@@ -24,7 +24,7 @@
       <li class="language-item">
         <h4 class="h5">{{language.title}}</h4>
         <div class="language-level" aria-hidden="true">
-          {% for step in range(1, resume.languages.scale | length + 1) %}
+          {% for step in range(1, 6) %}
           <i{% if step <= language.level %} class="filled"{% endif %}></i>
           {% endfor %}
         </div>

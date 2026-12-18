@@ -152,36 +152,34 @@ points = [
 [languages]
 title = "Languages"
 enabled = true
-# Proficiency levels, lowest first. Each language names one of them,
-# and its dots show where that level sits on this scale (Basic User = 1 dot).
-scale = [
-  "Basic User",
-  "Limited Working Proficiency",
-  "Professional Working Proficiency",
-  "Full Professional Proficiency",
-  "Native or Bilingual",
-]
+# level = number of filled dots, out of 5; proficiency = the text shown next to the dots
 
 [[language]]
 title = "English"
+level = 5
 proficiency = "Full Professional Proficiency"
 
 [[language]]
 title = "Bahasa Indonesia / Malay"
+level = 5
 proficiency = "Native or Bilingual"
 
 [[language]]
 title = "Chinese – Mandarin (spoken)"
+level = 5
 proficiency = "Native or Bilingual"
 
 [[language]]
 title = "German"
+level = 3
 proficiency = "Limited Working Proficiency"
 
 [[language]]
 title = "Spanish"
+level = 2
 proficiency = "Basic User"
 
 [[language]]
 title = "French"
+level = 1
 proficiency = "Basic User"

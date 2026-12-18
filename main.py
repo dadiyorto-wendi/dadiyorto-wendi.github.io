@@ -53,12 +53,9 @@ class Portfolio:
 
     def resume(self):
         data = self.load_toml_file(self.resume_toml)
-        # each language names a level on the proficiency scale; its dots show that level's place on the scale
-        scale = data["languages"]["scale"]
         for language in data["language"]:
-            if language["proficiency"] not in scale:
-                raise ValueError(f"Unknown proficiency '{language['proficiency']}' for {language['title']}")
-            language["level"] = scale.index(language["proficiency"]) + 1
+            if language["level"] not in range(1, 6):
+                raise ValueError(f"Language level must be 1 to 5, got {language['level']} for {language['title']}")
         return data
 
     def with_topic_counts(self, data, kind):
