@@ -69,7 +69,6 @@ config
 |-- projects.toml
 |-- resume.toml
 |-- social.toml
-|-- technologies.toml
 ```
 
 For example, to set your contact information, edit `config/about.toml`.

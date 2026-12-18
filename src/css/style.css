@@ -605,36 +605,6 @@ main {
 }
 
 
-/**
- * #clients 
- */
-
-.clients { margin-bottom: 15px; }
-
-.clients-title { margin-bottom: 20px; }
-
-.clients-list {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
-  gap: 15px;
-}
-
-.clients-item {
-  display: grid;
-  justify-items: center;
-  gap: 8px;
-  color: var(--light-gray);
-  font-size: var(--fs-7);
-}
-
-/* light tile, so that dark logos such as pandas stay visible */
-.clients-item img {
-  box-sizing: content-box;
-  padding: 12px;
-  background: var(--light-gray);
-  border-radius: 14px;
-  object-fit: contain;
-}
 
 
 

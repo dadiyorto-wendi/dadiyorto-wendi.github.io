@@ -16,6 +16,6 @@ icon = "snow-outline"
 text = "Piloting an EO-based warning system for JNCC that detects frozen ground and snow cover for wildlife conservation in the UK."
 
 [[doing]]
-title = "Climate Data Quality"
+title = "Climate Data Quality Control"
 icon = "shield-checkmark-outline"
 text = "Assessing and assuring the quality of Copernicus Climate Services datasets, applications and training Jupyter notebooks for ECMWF."

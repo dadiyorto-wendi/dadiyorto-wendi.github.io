@@ -10,7 +10,6 @@ class Portfolio:
         self.social_toml = "config/social.toml"
         self.doing_toml = "config/doing.toml"
         self.softskills_toml = "config/softskills.toml"
-        self.technologies_toml = "config/technologies.toml"
         self.resume_toml = "config/resume.toml"
         self.projects_toml = "config/projects.toml"
         self.publications_toml = "config/publications.toml"
@@ -52,10 +51,6 @@ class Portfolio:
     def softskills(self):
         return self.load_toml_file(self.softskills_toml)
 
-    def technologies(self):
-        data = self.load_toml_file(self.technologies_toml)
-        return data
-
     def resume(self):
         data = self.load_toml_file(self.resume_toml)
         # each language names a level on the proficiency scale; its dots show that level's place on the scale
@@ -90,7 +85,6 @@ if __name__ == "__main__":
     doing = portfolio.doing()
     social = portfolio.social()
     softskills = portfolio.softskills()
-    technologies = portfolio.technologies()
     resume = portfolio.resume()
     projects = portfolio.projects()
     publications = portfolio.publications()
@@ -105,7 +99,6 @@ if __name__ == "__main__":
         social=social,
         doing=doing,
         softskills=softskills,
-        technologies=technologies,
         resume=resume,
         projects=projects,
         publications=publications,

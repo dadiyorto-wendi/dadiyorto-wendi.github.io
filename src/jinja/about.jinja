@@ -23,7 +23,7 @@
 
   <section class="service">
 
-    <h3 class="h3 service-title">What I'm doing</h3>
+    <h3 class="h3 service-title">Highlight on my latest works</h3>
 
     <ul class="service-list">
       {% for do in doing %}
@@ -68,29 +68,6 @@
       </li>
 
       {% endfor %}
-    </ul>
-
-  </section>
-  {% endif %}
-
-  <!--
-          - clients
-        -->
-  {% if technologies.enabled %}
-  <section class="clients">
-
-    <h3 class="h3 clients-title">{{technologies.title}}</h3>
-
-    <ul class="clients-list">
-      {% for name, image in technologies.technologies.items() %}
-
-      <li class="clients-item">
-        <img src="{{image}}" alt="" width="36" height="36">
-        {{name}}
-      </li>
-
-      {% endfor %}
-
     </ul>
 
   </section>
