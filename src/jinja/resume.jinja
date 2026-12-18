@@ -1,5 +1,5 @@
 <!-- resume.jinja -->
-{% from 'macros.jinja' import icon, timeline %}
+{% from 'macros.jinja' import icon, timeline, resume_section %}
 <article class="resume" data-page="resume">
 
   <header>
@@ -16,33 +16,25 @@
 
   <!-- Languages -->
   {% if resume.languages.enabled %}
-  <section class="timeline">
-
-    <div class="title-wrapper">
-      <div class="icon-box">
-        {{ icon('language-outline') }}
-      </div>
-      <h3 class="h3">{{resume.languages.title}}</h3>
-    </div>
-
+  {% call resume_section(resume.languages.title, 'language-outline') %}
     <ul class="language-list content-card">
 
       {% for language in resume.language %}
 
       <li class="language-item">
         <h4 class="h5">{{language.title}}</h4>
-        <div class="language-level" role="img" aria-label="{{language.level}} out of 5">
-          {% for step in range(1, 6) %}
+        <div class="language-level" aria-hidden="true">
+          {% for step in range(1, resume.languages.scale | length + 1) %}
           <i{% if step <= language.level %} class="filled"{% endif %}></i>
           {% endfor %}
         </div>
+        <p class="language-proficiency">{{language.proficiency}}</p>
       </li>
 
       {% endfor %}
 
     </ul>
-
-  </section>
+  {% endcall %}
   {% endif %}
 
 </article>

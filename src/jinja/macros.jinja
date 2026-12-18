@@ -3,15 +3,23 @@
 <ion-icon {% if name.endswith('.svg') %}src{% else %}name{% endif %}="{{name}}" aria-hidden="true"></ion-icon>
 {%- endmacro %}
 
-{# One resume section: a heading with its icon, then the list of entries #}
-{% macro timeline(title, icon_name, entries) %}
-  <section class="timeline">
-    <div class="title-wrapper">
-      <div class="icon-box">
+{# A resume section that starts closed: clicking its heading opens and closes it #}
+{% macro resume_section(title, icon_name) %}
+  <details class="timeline">
+    <summary class="title-wrapper">
+      <span class="icon-box">
         {{ icon(icon_name) }}
-      </div>
+      </span>
       <h3 class="h3">{{title}}</h3>
-    </div>
+      <ion-icon name="chevron-down-outline" class="chevron" aria-hidden="true"></ion-icon>
+    </summary>
+    {{ caller() }}
+  </details>
+{% endmacro %}
+
+{# One resume section listing its entries on a timeline #}
+{% macro timeline(title, icon_name, entries) %}
+  {% call resume_section(title, icon_name) %}
     <ol class="timeline-list">
       {% for entry in entries %}
       <li class="timeline-item">
@@ -36,5 +44,36 @@
       </li>
       {% endfor %}
     </ol>
-  </section>
+  {% endcall %}
+{% endmacro %}
+
+{#
+  Topic filter for the Portfolio and Publications pages: an "All" button and one button per topic,
+  each with its number of items, then a status line naming what is shown.
+  noun is the singular name of the items ("project"); preposition joins it to a topic ("3 projects in Research").
+  script.js does the filtering, on items marked with data-topics.
+#}
+{% macro topic_filter(topics, total, noun, preposition, all_icon) %}
+  <ul class="topic-list" aria-label="Filter {{noun}}s by topic">
+    <li>
+      <button class="topic-btn" data-topic-btn="all" aria-pressed="true">
+        {{ icon(all_icon) }}
+        <span>All</span>
+        <data value="{{total}}">{{total}}</data>
+      </button>
+    </li>
+    {% for topic in topics %}
+    <li>
+      <button class="topic-btn" data-topic-btn="{{topic.name}}" aria-pressed="false">
+        {{ icon(topic.icon) }}
+        <span>{{topic.name}}</span>
+        <data value="{{topic.count}}">{{topic.count}}</data>
+      </button>
+    </li>
+    {% endfor %}
+  </ul>
+
+  <p class="topic-status" data-topic-status data-noun="{{noun}}" data-preposition="{{preposition}}" aria-live="polite">
+    All {{total}} {{noun}}s
+  </p>
 {% endmacro %}

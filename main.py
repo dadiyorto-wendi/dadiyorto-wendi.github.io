@@ -57,31 +57,31 @@ class Portfolio:
         return data
 
     def resume(self):
-        toml_cfg = self.load_toml_file(self.resume_toml)
-        return toml_cfg
-
-    def projects(self):
-        return self.load_toml_file(self.projects_toml)
-
-    def publications(self):
-        data = self.load_toml_file(self.publications_toml)
-        known = [topic["name"] for topic in data["topic"]]
-        for publication in data["publication"]:
-            unknown = set(publication["topics"]) - set(known)
-            if unknown:
-                raise ValueError(f"Unknown topic {unknown} in publication '{publication['title']}'")
-        # number of publications per topic, shown on the filter buttons
-        for topic in data["topic"]:
-            topic["count"] = sum(topic["name"] in p["topics"] for p in data["publication"])
+        data = self.load_toml_file(self.resume_toml)
+        # each language names a level on the proficiency scale; its dots show that level's place on the scale
+        scale = data["languages"]["scale"]
+        for language in data["language"]:
+            if language["proficiency"] not in scale:
+                raise ValueError(f"Unknown proficiency '{language['proficiency']}' for {language['title']}")
+            language["level"] = scale.index(language["proficiency"]) + 1
         return data
 
-    def categories(self):
-        filters = []
-        projects = self.projects()["project"]
-        for project in projects:
-            filters.append(project["category"])
-        # dict.fromkeys drops duplicates but keeps the order of projects.toml
-        return list(dict.fromkeys(filters))
+    def with_topic_counts(self, data, kind):
+        """Check that every item uses topics defined in the file, and count the items under each topic for the filter buttons."""
+        known = {topic["name"] for topic in data["topic"]}
+        for item in data[kind]:
+            unknown = set(item["topics"]) - known
+            if unknown:
+                raise ValueError(f"Unknown topic {unknown} in {kind} '{item['title']}'")
+        for topic in data["topic"]:
+            topic["count"] = sum(topic["name"] in item["topics"] for item in data[kind])
+        return data
+
+    def projects(self):
+        return self.with_topic_counts(self.load_toml_file(self.projects_toml), "project")
+
+    def publications(self):
+        return self.with_topic_counts(self.load_toml_file(self.publications_toml), "publication")
 
 
 if __name__ == "__main__":
@@ -94,7 +94,6 @@ if __name__ == "__main__":
     resume = portfolio.resume()
     projects = portfolio.projects()
     publications = portfolio.publications()
-    categories = portfolio.categories()
 
     env = Environment(loader=FileSystemLoader("src/jinja"))
     env.filters["format_date"] = portfolio.format_date
@@ -110,7 +109,6 @@ if __name__ == "__main__":
         resume=resume,
         projects=projects,
         publications=publications,
-        categories=categories,
     )
 
     portfolio.write_file("index.html", html_render)

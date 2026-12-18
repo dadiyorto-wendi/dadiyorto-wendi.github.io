@@ -1,77 +1,49 @@
 <!-- portfolio.jinja -->
-{% from 'macros.jinja' import icon %}
+{% from 'macros.jinja' import icon, topic_filter %}
 <article class="portfolio" data-page="portfolio">
 
   <header>
     <h2 class="h2 article-title">Portfolio</h2>
   </header>
 
-  <section class="projects">
+  <section class="projects" data-topic-filter>
 
-    <ul class="filter-list">
+    <p class="page-intro">{{projects.intro}}</p>
 
-      <li class="filter-item">
-        <button class="active" data-filter-btn>All</button>
-      </li>
-
-      {% for category in categories %}
-      <li class="filter-item">
-        <button data-filter-btn>{{category}}</button>
-      </li>
-      {% endfor %}
-
-    </ul>
-
-    <div class="filter-select-box">
-
-      <button class="filter-select" data-select>
-
-        <div class="select-value" data-selecct-value>Select category</div>
-
-        <div class="select-icon">
-          <ion-icon name="chevron-down"></ion-icon>
-        </div>
-
-      </button>
-
-      <ul class="select-list">
-
-        <li class="select-item">
-          <button data-select-item>All</button>
-        </li>
-
-        {% for category in categories %}
-        <li class="select-item">
-          <button data-select-item>{{category}}</button>
-        </li>
-        {% endfor %}
-
-      </ul>
-
-    </div>
+    {{ topic_filter(projects.topic, projects.project | length, 'project', 'in', 'grid-outline') }}
 
     <ul class="project-list">
 
       {% for project in projects.project %}
 
-      <li class="project-item  active" data-filter-item data-category="{{project.category | lower}}">
-        <a{% if project.url %} href="{{project.url}}" target="_blank" rel="noopener"{% endif %}>
+      <li class="project-item" data-topics="{{project.topics | join('|')}}">
 
-          <figure class="project-img icon-tile">
-            {% if project.url %}
-            <div class="project-item-icon-box">
-              <ion-icon name="open-outline"></ion-icon>
-            </div>
-            {% endif %}
+        <span class="icon-box project-icon">{{ icon(project.icon) }}</span>
 
-            {{ icon(project.icon) }}
-          </figure>
+        <div class="project-body">
 
           <h3 class="project-title">{{project.title}}</h3>
 
-          <p class="project-category">{{project.client}}</p>
+          <p class="project-client">
+            {{project.client}}
+            <span class="project-sector">{{project.sector}}</span>
+          </p>
 
-        </a>
+          <p class="project-summary">{{project.summary}}</p>
+
+          <ul class="project-meta">
+            <li>{{ icon('location-outline') }}<span>{{project.where}}</span></li>
+            <li>{{ icon('briefcase-outline') }}<span>{{project.employer}} · {{project.period}}</span></li>
+          </ul>
+
+          {% if project.url %}
+          <a class="project-link" href="{{project.url}}" target="_blank" rel="noopener">
+            {{project.link or 'View project'}} {{ icon('open-outline') }}
+          </a>
+          {% endif %}
+
+        </div>
+
       </li>
 
       {% endfor %}

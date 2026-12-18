@@ -25,66 +25,6 @@ document.querySelectorAll("a[data-email]").forEach(function (link) {
 
 
 
-// custom select variables
-const select = document.querySelector("[data-select]");
-const selectItems = document.querySelectorAll("[data-select-item]");
-const selectValue = document.querySelector("[data-selecct-value]");
-const filterBtn = document.querySelectorAll("[data-filter-btn]");
-
-select.addEventListener("click", function () { elementToggleFunc(this); });
-
-// add event in all select items
-for (let i = 0; i < selectItems.length; i++) {
-  selectItems[i].addEventListener("click", function () {
-
-    let selectedValue = this.innerText.toLowerCase();
-    selectValue.innerText = this.innerText;
-    elementToggleFunc(select);
-    filterFunc(selectedValue);
-
-  });
-}
-
-// filter variables
-const filterItems = document.querySelectorAll("[data-filter-item]");
-
-const filterFunc = function (selectedValue) {
-
-  for (let i = 0; i < filterItems.length; i++) {
-
-    if (selectedValue === "all") {
-      filterItems[i].classList.add("active");
-    } else if (selectedValue === filterItems[i].dataset.category) {
-      filterItems[i].classList.add("active");
-    } else {
-      filterItems[i].classList.remove("active");
-    }
-
-  }
-
-}
-
-// add event in all filter button items for large screen
-let lastClickedBtn = filterBtn[0];
-
-for (let i = 0; i < filterBtn.length; i++) {
-
-  filterBtn[i].addEventListener("click", function () {
-
-    let selectedValue = this.innerText.toLowerCase();
-    selectValue.innerText = this.innerText;
-    filterFunc(selectedValue);
-
-    lastClickedBtn.classList.remove("active");
-    this.classList.add("active");
-    lastClickedBtn = this;
-
-  });
-
-}
-
-
-
 // contact form variables
 const form = document.querySelector("[data-form]");
 const formInputs = document.querySelectorAll("[data-form-input]");
@@ -119,34 +59,37 @@ form.addEventListener("submit", function (event) {
 
 
 
-// publications: filter the list by topic
-const topicButtons = document.querySelectorAll(".topic-btn[data-topic-btn]");
-const topicStatus = document.querySelector("[data-topic-status]");
-const publicationItems = document.querySelectorAll("[data-topics]");
+// topic filters on the Portfolio and Publications pages: show only the items that carry the chosen topic
+document.querySelectorAll("[data-topic-filter]").forEach(function (page) {
+  const items = page.querySelectorAll("[data-topics]");
+  const topicButtons = page.querySelectorAll(".topic-btn");
+  const status = page.querySelector("[data-topic-status]");
+  const noun = status.dataset.noun;
 
-const filterPublications = function (topic) {
-  let shown = 0;
+  const filterItems = function (topic) {
+    let shown = 0;
 
-  publicationItems.forEach(function (item) {
-    const match = topic === "all" || item.dataset.topics.split("|").includes(topic);
-    item.hidden = !match;
-    if (match) shown++;
-  });
+    items.forEach(function (item) {
+      const match = topic === "all" || item.dataset.topics.split("|").includes(topic);
+      item.hidden = !match;
+      if (match) shown++;
+    });
 
-  topicButtons.forEach(function (button) {
-    button.setAttribute("aria-pressed", button.dataset.topicBtn === topic);
-  });
+    topicButtons.forEach(function (button) {
+      button.setAttribute("aria-pressed", button.dataset.topicBtn === topic);
+    });
 
-  topicStatus.textContent = topic === "all"
-    ? "All " + shown + " publications"
-    : shown + (shown === 1 ? " publication" : " publications") + " on " + topic;
-}
+    status.textContent = topic === "all"
+      ? "All " + shown + " " + noun + "s"
+      : shown + " " + noun + (shown === 1 ? "" : "s") + " " + status.dataset.preposition + " " + topic;
+  }
 
-// the topic buttons at the top, and the topic labels inside each publication
-document.querySelectorAll("[data-topic-btn]").forEach(function (button) {
-  button.addEventListener("click", function () {
-    filterPublications(this.dataset.topicBtn);
-    if (!this.classList.contains("topic-btn")) topicStatus.scrollIntoView({ behavior: "smooth", block: "center" });
+  // the buttons at the top, and the topic labels inside each publication
+  page.querySelectorAll("[data-topic-btn]").forEach(function (button) {
+    button.addEventListener("click", function () {
+      filterItems(this.dataset.topicBtn);
+      if (!this.classList.contains("topic-btn")) status.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
   });
 });
 

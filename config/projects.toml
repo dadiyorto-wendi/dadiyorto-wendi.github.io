@@ -1,63 +1,272 @@
+# Portfolio page
+# intro: the sentence above the filter buttons.
+# Topics are the filter buttons, in the order shown; each project lists one or more of them and the page counts them.
 # icon = an ionicon name (https://ionic.io/ionicons) or a path to an .svg file
-# url is optional: without it the card is shown but not clickable
+#
+# Every project has the same fields:
+#   title, client, sector (the kind of client), summary (what was done),
+#   where (location of the work), employer and period (the job it was done in), topics, icon
+#   url is optional: when given, the card ends with a link to it, labelled "View project"
+#   or with the text in link.
+# Projects are listed newest first, grouped by employer.
+
+intro = "Projects for intergovernmental agencies, governments, reinsurers, development banks, mining and corporate clients, WWF offices and research consortia, covering Southeast Asia, Europe, Africa, and global supply chains and investment portfolios. Choose a label to see the related projects."
+
+[[topic]]
+name = "Tool / Use Cases Development"
+icon = "construct-outline"
+
+[[topic]]
+name = "Modelling / Forecasting"
+icon = "trending-up-outline"
+
+[[topic]]
+name = "Climate Risk Assessment"
+icon = "thunderstorm-outline"
+
+[[topic]]
+name = "Research"
+icon = "flask-outline"
+
+[[topic]]
+name = "Satellite Earth Observation (EO)"
+icon = "./config/assets/icons/satellite.svg"
+
+[[topic]]
+name = "Data Science"
+icon = "analytics-outline"
+
+[[topic]]
+name = "Training & Capacity Building"
+icon = "easel-outline"
+
+
+######## Oxidian (freelance), 2025 – present ########
 
 [[project]]
 title = "Hydrological Analysis Toolkits (HAT) and QGIS plugins"
 client = "ECMWF"
-category = "Earth Observation"
+sector = "Intergovernmental"
+summary = "Toolkits and QGIS plugins to analyse and visualise hydrological model outputs and related data from the Copernicus DestinE platform."
+where = "Europe"
+employer = "Oxidian (freelance)"
+period = "2025 – present"
+topics = ["Tool / Use Cases Development", "Modelling / Forecasting", "Data Science"]
 icon = "water-outline"
 url = "https://github.com/ecmwf/hat"
 
 [[project]]
 title = "EO workflows for drought, wildfire and algal bloom"
 client = "EUMETSAT"
-category = "Earth Observation"
+sector = "Intergovernmental"
+summary = "Cloud-optimised EO data workflows, built through use cases for European drought, wildfire and marine algal bloom, using Copernicus EO data and infrastructure services."
+where = "Europe"
+employer = "Oxidian (freelance)"
+period = "2025 – present"
+topics = ["Tool / Use Cases Development", "Satellite Earth Observation (EO)", "Data Science"]
 icon = "flame-outline"
 url = "https://www.eumetsat.int/"
 
 [[project]]
 title = "Severe weather scheme / warning system"
 client = "JNCC"
-category = "Earth Observation"
+sector = "Governmental"
+summary = "A pilot EO-based scheme that detects and alerts on frozen ground and snow cover, for wildlife conservation."
+where = "United Kingdom"
+employer = "Oxidian (freelance)"
+period = "2025 – present"
+topics = ["Tool / Use Cases Development", "Satellite Earth Observation (EO)"]
 icon = "snow-outline"
 url = "https://jncc.gov.uk/our-work/severe-weather-scheme/"
 
 [[project]]
 title = "Copernicus Climate Services quality assurance"
 client = "ECMWF"
-category = "Earth Observation"
+sector = "Intergovernmental"
+summary = "Quality assessment and assurance of Copernicus Climate Services datasets, applications, learning resources and training Jupyter notebooks."
+where = "Europe"
+employer = "Oxidian (freelance)"
+period = "2025 – present"
+topics = ["Data Science", "Training & Capacity Building"]
 icon = "shield-checkmark-outline"
 url = "https://climate.copernicus.eu/"
 
-[[project]]
-title = "Agrivoltaics analytics and decision support"
-client = "Sunjul"
-category = "Climate Risk"
-icon = "sunny-outline"
+
+######## WWF Germany, 2024 – 2025 ########
 
 [[project]]
-title = "Risk Filter Suite"
-client = "World Wildlife Fund (WWF)"
-category = "Climate Risk"
-icon = "leaf-outline"
+title = "Risk Filter Suite: training WWF offices in water & biodiversity risk assessment"
+client = "WWF offices in Germany, Italy, South Africa, France, Switzerland, Sweden, Denmark, the USA and Indonesia"
+sector = "NGO"
+summary = "Guidance, training and capacity building on water and biodiversity risk assessment, from prospection and data processing to delivering the assessment."
+where = "Global supply chains and investment portfolios"
+employer = "WWF Germany"
+period = "2024 – 2025"
+topics = ["Training & Capacity Building", "Climate Risk Assessment"]
+icon = "people-outline"
 url = "https://riskfilter.org/"
 
 [[project]]
-title = "Climate risk assessments for banking and mining"
-client = "Climate Risk Services"
-category = "Climate Risk"
-icon = "stats-chart-outline"
+title = "Water & biodiversity risk across corporate supply chains"
+client = "Corporate clients in Europe, the USA and South Africa"
+sector = "Corporate"
+summary = "Water and biodiversity risk assessments for a supermarket chain and companies in apparel, agriculture, food and beverage, and furniture."
+where = "Global supply chains"
+employer = "WWF Germany"
+period = "2024 – 2025"
+topics = ["Climate Risk Assessment"]
+icon = "cart-outline"
 
 [[project]]
-title = "Digital Earth: near real-time flood risk forecasting"
-client = "Helmholtz - GFZ"
-category = "Research"
+title = "Water & biodiversity risk of Indonesian public assets"
+client = "PLN and PT SMI, Indonesia"
+sector = "Governmental"
+summary = "Water and biodiversity risk assessment of public assets and operation sites."
+where = "Indonesia"
+employer = "WWF Germany"
+period = "2024 – 2025"
+topics = ["Climate Risk Assessment"]
+icon = "flash-outline"
+
+
+######## Sunjul (co-founder), 2022 – 2026 ########
+
+[[project]]
+title = "Agrivoltaics analytics and decision support"
+client = "Sunjul GmbH and Sunjul Ltd"
+sector = "Start-up (co-founder)"
+summary = "SaaS for agrivoltaics data analytics and decision support, for climate resilient farming and sustainable solar solutions."
+where = "Germany and the UK"
+employer = "Sunjul"
+period = "2022 – 2026"
+topics = ["Tool / Use Cases Development", "Climate Risk Assessment", "Data Science"]
+icon = "sunny-outline"
+
+
+######## Climate Risk Services, 2021 – 2022 ########
+
+[[project]]
+title = "Physical & transition climate risk of investment portfolios"
+client = "FMO (Dutch Entrepreneurial Development Bank) and EBRD"
+sector = "Financial institutions"
+summary = "Climate risk assessment of physical and transition risks for sectors with different vulnerabilities, aligned with ECB climate finance disclosure."
+where = "Global investment portfolios and supply chains"
+employer = "Climate Risk Services"
+period = "2021 – 2022"
+topics = ["Climate Risk Assessment", "Data Science"]
+icon = "cash-outline"
+
+[[project]]
+title = "Climate risk of mining sites & critical infrastructure"
+client = "Agnico Eagle and a non-disclosed mining company"
+sector = "Mining"
+summary = "Climate risk assessment of physical and transition risks for different types of operations, infrastructure and sensitivities."
+where = "Global mining operation sites"
+employer = "Climate Risk Services"
+period = "2021 – 2022"
+topics = ["Climate Risk Assessment", "Data Science"]
+icon = "hammer-outline"
+
+
+######## GFZ Potsdam, 2019 – 2021 ########
+
+[[project]]
+title = "Digital Earth: flood and drought modelling for Germany"
+client = "Helmholtz Digital Earth Consortium"
+sector = "Research"
+summary = "Modelled the climate impact of floods and droughts across Germany, and co-developed a near real-time flood risk forecasting model and a flood defence detection model using machine learning and EO data."
+where = "Germany"
+employer = "GFZ Potsdam"
+period = "2019 – 2021"
+topics = ["Research", "Modelling / Forecasting", "Climate Risk Assessment", "Satellite Earth Observation (EO)", "Data Science"]
 icon = "earth-outline"
 url = "https://www.digitalearth-hgf.de/"
 
+
+######## University of Potsdam, 2015 – 2019 ########
+
 [[project]]
 title = "NatRiskChange: big data mining of climate hazards"
-client = "University of Potsdam"
-category = "Research"
+client = "DFG NatRiskChange research group"
+sector = "Research"
+summary = "A novel big data mining tool for the complex, non-linear space-time characteristics of floods, droughts, and compounding and cascading climate hazards."
+where = "Germany"
+employer = "University of Potsdam"
+period = "2015 – 2019"
+topics = ["Research", "Climate Risk Assessment", "Data Science"]
 icon = "thunderstorm-outline"
 url = "https://www.uni-potsdam.de/en/natriskchange"
+
+
+######## TMSI – NUS, 2011 – 2015 ########
+
+[[project]]
+title = "Flooding in Asia Mega Cities"
+client = "Willis Research Network, UK"
+sector = "Reinsurance"
+summary = "Flood risk modelling under climate change scenarios."
+where = "Jakarta and Tangerang, Indonesia"
+employer = "TMSI – NUS"
+period = "2011 – 2015"
+topics = ["Modelling / Forecasting", "Climate Risk Assessment"]
+icon = "business-outline"
+
+[[project]]
+title = "Impact of Climate Change on Extreme Rainfall and Drainage Design"
+client = "Public Utilities Board (PUB), Singapore"
+sector = "Governmental"
+summary = "Climate risk modelling under climate change scenarios."
+where = "Singapore"
+employer = "TMSI – NUS"
+period = "2011 – 2015"
+topics = ["Modelling / Forecasting", "Climate Risk Assessment"]
+icon = "rainy-outline"
+
+[[project]]
+title = "High Resolution Regional Climate Change Impact Study over Singapore"
+client = "Building and Construction Authority (BCA), Singapore"
+sector = "Governmental"
+summary = "Climate risk modelling under climate change scenarios."
+where = "Singapore"
+employer = "TMSI – NUS"
+period = "2011 – 2015"
+topics = ["Modelling / Forecasting", "Climate Risk Assessment"]
+icon = "thermometer-outline"
+
+[[project]]
+title = "Hydro-ecological modelling of a Singapore swamp forest"
+client = "National Parks Board (NParks), Singapore"
+sector = "Governmental"
+summary = "Hydro-ecological modelling, with a biodiversity and water risk assessment of the swamp forest."
+where = "Singapore"
+employer = "TMSI – NUS"
+period = "2011 – 2015"
+topics = ["Modelling / Forecasting", "Climate Risk Assessment"]
+icon = "leaf-outline"
+
+[[project]]
+title = "Flood risk under climate change in Kuching and the Hong River"
+client = "TMSI – NUS, Singapore"
+sector = "Research"
+summary = "Flood risk modelling under climate change scenarios."
+where = "Kuching, Malaysia; Hong River, Vietnam"
+employer = "TMSI – NUS"
+period = "2011 – 2015"
+topics = ["Research", "Modelling / Forecasting", "Climate Risk Assessment"]
+icon = "./config/assets/icons/flood.svg"
+url = "https://doi.org/10.1007/978-981-10-7218-5_39"
+link = "Read the Kuching paper"
+
+
+######## UNEP-DHI, 2011 ########
+
+[[project]]
+title = "Climate change and the water resources of Lake Victoria"
+client = "UNEP-DHI, Denmark"
+sector = "Research"
+summary = "Assessment of climate change scenarios on the water resources of the Lake Victoria Basin of the Nile River."
+where = "Nile River – Lake Victoria Basin, Africa"
+employer = "UNEP-DHI"
+period = "2011"
+topics = ["Research", "Modelling / Forecasting", "Climate Risk Assessment"]
+icon = "boat-outline"

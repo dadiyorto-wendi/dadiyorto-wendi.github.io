@@ -1,39 +1,18 @@
 <!-- publications.jinja -->
-{% from 'macros.jinja' import icon %}
-<article class="publications" data-page="publications">
+{% from 'macros.jinja' import icon, topic_filter %}
+<article class="publications" data-page="publications" data-topic-filter>
 
   <header>
     <h2 class="h2 article-title">Publications</h2>
   </header>
 
-  <p class="publications-intro">
+  <p class="page-intro">
     Choose a topic to see the related publications, and click a title for the details.
     My publications are also listed on
     <a href="{{publications.profile}}" target="_blank" rel="noopener">ResearchGate</a>.
   </p>
 
-  <ul class="topic-list" aria-label="Filter publications by topic">
-    <li>
-      <button class="topic-btn" data-topic-btn="all" aria-pressed="true">
-        {{ icon('library-outline') }}
-        <span>All</span>
-        <data value="{{publications.publication | length}}">{{publications.publication | length}}</data>
-      </button>
-    </li>
-    {% for topic in publications.topic %}
-    <li>
-      <button class="topic-btn" data-topic-btn="{{topic.name}}" aria-pressed="false">
-        {{ icon(topic.icon) }}
-        <span>{{topic.name}}</span>
-        <data value="{{topic.count}}">{{topic.count}}</data>
-      </button>
-    </li>
-    {% endfor %}
-  </ul>
-
-  <p class="publications-status" data-topic-status aria-live="polite">
-    All {{publications.publication | length}} publications
-  </p>
+  {{ topic_filter(publications.topic, publications.publication | length, 'publication', 'on', 'library-outline') }}
 
   <ol class="pub-list">
     {% for item in publications.publication %}
@@ -43,7 +22,7 @@
 
         <summary>
           <span class="pub-title">{{item.title}} <span class="pub-year">– {{item.year}}</span></span>
-          <ion-icon name="chevron-down-outline" class="pub-chevron" aria-hidden="true"></ion-icon>
+          <ion-icon name="chevron-down-outline" class="chevron" aria-hidden="true"></ion-icon>
         </summary>
 
         <div class="pub-details">
