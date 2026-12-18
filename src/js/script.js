@@ -16,42 +16,12 @@ sidebarBtn.addEventListener("click", function () { elementToggleFunc(sidebar); }
 
 
 
-// testimonials variables
-const testimonialsItem = document.querySelectorAll("[data-testimonials-item]");
-const modalContainer = document.querySelector("[data-modal-container]");
-const modalCloseBtn = document.querySelector("[data-modal-close-btn]");
-const overlay = document.querySelector("[data-overlay]");
+// email links: the address is written as name[at]domain in the page to deter spam bots
+const emailAddress = function (elem) { return elem.dataset.email.replace("[at]", "@"); }
 
-// modal variable
-const modalImg = document.querySelector("[data-modal-img]");
-const modalTitle = document.querySelector("[data-modal-title]");
-const modalText = document.querySelector("[data-modal-text]");
-
-// modal toggle function
-const testimonialsModalFunc = function () {
-  modalContainer.classList.toggle("active");
-  overlay.classList.toggle("active");
-}
-
-// add click event to all modal items
-for (let i = 0; i < testimonialsItem.length; i++) {
-
-  testimonialsItem[i].addEventListener("click", function () {
-
-    modalImg.src = this.querySelector("[data-testimonials-avatar]").src;
-    modalImg.alt = this.querySelector("[data-testimonials-avatar]").alt;
-    modalTitle.innerHTML = this.querySelector("[data-testimonials-title]").innerHTML;
-    modalText.innerHTML = this.querySelector("[data-testimonials-text]").innerHTML;
-
-    testimonialsModalFunc();
-
-  });
-
-}
-
-// add click event to modal close button
-modalCloseBtn.addEventListener("click", testimonialsModalFunc);
-overlay.addEventListener("click", testimonialsModalFunc);
+document.querySelectorAll("a[data-email]").forEach(function (link) {
+  link.href = "mailto:" + emailAddress(link);
+});
 
 
 
@@ -133,6 +103,52 @@ for (let i = 0; i < formInputs.length; i++) {
 
   });
 }
+
+
+
+// open the visitor's mail app with the message filled in
+form.addEventListener("submit", function (event) {
+  event.preventDefault();
+
+  const subject = "Website message from " + form.elements.fullname.value;
+  const body = form.elements.message.value + "\n\n" + form.elements.fullname.value + "\n" + form.elements.email.value;
+
+  window.location.href = "mailto:" + emailAddress(form) +
+    "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+});
+
+
+
+// publications: filter the list by topic
+const topicButtons = document.querySelectorAll(".topic-btn[data-topic-btn]");
+const topicStatus = document.querySelector("[data-topic-status]");
+const publicationItems = document.querySelectorAll("[data-topics]");
+
+const filterPublications = function (topic) {
+  let shown = 0;
+
+  publicationItems.forEach(function (item) {
+    const match = topic === "all" || item.dataset.topics.split("|").includes(topic);
+    item.hidden = !match;
+    if (match) shown++;
+  });
+
+  topicButtons.forEach(function (button) {
+    button.setAttribute("aria-pressed", button.dataset.topicBtn === topic);
+  });
+
+  topicStatus.textContent = topic === "all"
+    ? "All " + shown + " publications"
+    : shown + (shown === 1 ? " publication" : " publications") + " on " + topic;
+}
+
+// the topic buttons at the top, and the topic labels inside each publication
+document.querySelectorAll("[data-topic-btn]").forEach(function (button) {
+  button.addEventListener("click", function () {
+    filterPublications(this.dataset.topicBtn);
+    if (!this.classList.contains("topic-btn")) topicStatus.scrollIntoView({ behavior: "smooth", block: "center" });
+  });
+});
 
 
 

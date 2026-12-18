@@ -9,7 +9,7 @@
     <figure>
       <iframe
         src="{{about.googlemaps}}"
-        width="400" height="300" loading="lazy"></iframe>
+        width="400" height="300" loading="lazy" title="Map of {{about.location}}"></iframe>
     </figure>
   </section>
 
@@ -17,7 +17,7 @@
 
     <h3 class="h3 form-title">Contact Form</h3>
 
-    <form action="mailto:{{about.email}}" method="POST" class="form" data-form>
+    <form class="form" data-form data-email="{{about.email}}">
 
       <div class="input-wrapper">
         <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>

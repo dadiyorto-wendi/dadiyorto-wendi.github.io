@@ -64,14 +64,24 @@ class Portfolio:
         return self.load_toml_file(self.projects_toml)
 
     def publications(self):
-        return self.load_toml_file(self.publications_toml)
+        data = self.load_toml_file(self.publications_toml)
+        known = [topic["name"] for topic in data["topic"]]
+        for publication in data["publication"]:
+            unknown = set(publication["topics"]) - set(known)
+            if unknown:
+                raise ValueError(f"Unknown topic {unknown} in publication '{publication['title']}'")
+        # number of publications per topic, shown on the filter buttons
+        for topic in data["topic"]:
+            topic["count"] = sum(topic["name"] in p["topics"] for p in data["publication"])
+        return data
 
     def categories(self):
         filters = []
         projects = self.projects()["project"]
         for project in projects:
             filters.append(project["category"])
-        return set(filters)
+        # dict.fromkeys drops duplicates but keeps the order of projects.toml
+        return list(dict.fromkeys(filters))
 
 
 if __name__ == "__main__":

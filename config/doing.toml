@@ -1,19 +1,21 @@
-[[doing]]
-title = "Climate Risk Analytics"
-icon = "./config/assets/icons/ai.svg"
-text = "Building climate and flood risk analytics that connect data pipelines to decision-ready outputs."
+# icon = an ionicon name (https://ionic.io/ionicons) or a path to an .svg file
 
 [[doing]]
-title = "Geospatial Insights"
-icon = "./config/assets/icons/compass.svg"
-text = "Creating geospatial analyses, mapping, and dashboards for hazard and vulnerability assessments."
+title = "Earth Observation Tools"
+icon = "./config/assets/icons/satellite.svg"
+text = "Developing the Hydrological Analysis Toolkits (HAT) and QGIS plugins for ECMWF to analyse and visualise hydrological model outputs from the Copernicus DestinE platform."
 
 [[doing]]
-title = "Hydrology & Water Modelling"
-icon = "./config/assets/icons/mobile.svg"
-text = "Designing hydrological, flood, and coastal impact models for resilient infrastructure planning."
+title = "Cloud EO Data Workflows"
+icon = "cloud-outline"
+text = "Building cloud-optimised EO workflows for EUMETSAT, with use cases on European drought, wildfire and marine algal bloom."
 
 [[doing]]
-title = "Product & Project Leadership"
-icon = "./config/assets/icons/gear.svg"
-text = "Coordinating interdisciplinary teams to deliver climate resilience products and services."
+title = "Severe Weather Warning"
+icon = "snow-outline"
+text = "Piloting an EO-based warning system for JNCC that detects frozen ground and snow cover for wildlife conservation in the UK."
+
+[[doing]]
+title = "Climate Data Quality"
+icon = "shield-checkmark-outline"
+text = "Assessing and assuring the quality of Copernicus Climate Services datasets, applications and training Jupyter notebooks for ECMWF."

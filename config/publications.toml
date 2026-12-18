@@ -1,7 +1,416 @@
-[[post]]
-category = "Publications"
-title = "Climate risk & hydrology research"
-subtitle = "Full list of journal articles and conference papers available online."
-datetime = "2024-01-01"
-image = "./config/assets/posts/blog-1.jpg"
-url = "https://www.tinyurl.com/reds-publication"
+# Publications, newest first.
+#
+# Every [[publication]] takes: title, year, type, topics, authors, source, summary
+# Optional:                    url (the title then links to it)
+# topics must be names from the [[topic]] list below; the site build stops
+# with an error if one is misspelt. "highlight" is the author name shown in bold.
+
+highlight = "Wendi, D."
+profile = "https://www.researchgate.net/profile/dadiyorto-wendi"
+
+################ Topics #########################
+#################################################
+# Shown as filter buttons, in this order.
+# icon = an ionicon name (https://ionic.io/ionicons) or a path to an .svg file
+
+[[topic]]
+name = "Flood Modelling"
+icon = "./config/assets/icons/flood.svg"
+
+[[topic]]
+name = "Climate Risks"
+icon = "thunderstorm-outline"
+
+[[topic]]
+name = "AI / Machine Learning"
+icon = "hardware-chip-outline"
+
+[[topic]]
+name = "Satellite EO"
+icon = "./config/assets/icons/satellite.svg"
+
+[[topic]]
+name = "Rainfall"
+icon = "rainy-outline"
+
+[[topic]]
+name = "Forecasting"
+icon = "trending-up-outline"
+
+[[topic]]
+name = "Non-linear Dynamics"
+icon = "infinite-outline"
+
+[[topic]]
+name = "Water Resources"
+icon = "water-outline"
+
+[[topic]]
+name = "Data Mining"
+icon = "server-outline"
+
+[[topic]]
+name = "Sustainability Reporting"
+icon = "clipboard-outline"
+
+[[topic]]
+name = "Geomorphology"
+icon = "./config/assets/icons/mountain.svg"
+
+################ Publication types ##############
+#################################################
+# Icon shown next to each type in the expanded entry
+
+[types]
+"Journal article" = "newspaper-outline"
+"Editorial" = "newspaper-outline"
+"Book chapter" = "book-outline"
+"PhD thesis" = "school-outline"
+"Preprint" = "document-outline"
+"Report" = "document-text-outline"
+"Software" = "code-slash-outline"
+"Poster" = "easel-outline"
+"Conference paper" = "easel-outline"
+"Conference abstract" = "easel-outline"
+
+################ Publications ###################
+#################################################
+[[publication]]
+title = "Disaster-related task forces within the research training group “Natural Hazards and Risks in a Changing World” from 2015 to 2024"
+year = "2026"
+type = "Report"
+topics = ["Climate Risks"]
+authors = "Lebek, K. E., Agarwal, A., Arango Carmona, M. I., … Wendi, D. (53 authors)"
+source = "University of Potsdam"
+url = "https://doi.org/10.25932/publishup-71269"
+summary = "Collects the work of doctoral task forces that investigated natural disasters shortly after they struck, as a lasting reference on rapid, hands-on and interdisciplinary hazard research."
+
+[[publication]]
+title = "The next level: Quality metrics for climate indicators"
+year = "2025"
+type = "Poster"
+topics = ["Satellite EO", "Climate Risks"]
+authors = "Burggraaff, O., Reynolds, N., Bialek, A., Wendi, D., Triggs, H., Tipping, D., Obregon, A., & Nightingale, J."
+source = "International Ocean Colour Science Meeting, Darmstadt [poster]"
+url = "https://doi.org/10.5281/zenodo.17939373"
+summary = "A review of 36 derived datasets in the Copernicus Climate Change Service finds gaps in how quality metrics and uncertainty are carried through to the climate indicators people use, and explores how to judge whether they are fit for purpose."
+
+[[publication]]
+title = "WWF Risk Filter Suite and ESRS technical guidance, version 2.0"
+year = "2024"
+type = "Report"
+topics = ["Sustainability Reporting", "Climate Risks", "Water Resources"]
+authors = "Bailey, L., Laporte-Bisquit, A., Church, R., Meza, I., Reinhart, F., Vatter, J., Walsh, M., & Wendi, D."
+source = "WWF Germany"
+url = "https://doi.org/10.5281/zenodo.13736021"
+summary = "Shows companies and financial institutions how to use the WWF Risk Filter tools for EU sustainability reporting on water (ESRS E3) and biodiversity (ESRS E4)."
+
+[[publication]]
+title = "Editorial: Multivariate extremes and compound, interconnected and cascading events: Understanding the past and projections into the future"
+year = "2022"
+type = "Editorial"
+topics = ["Climate Risks", "Flood Modelling", "Forecasting"]
+authors = "Ganguli, P., Lin, N., & Wendi, D."
+source = "Frontiers in Water, 4, 1052694"
+url = "https://doi.org/10.3389/frwa.2022.1052694"
+summary = "Introduces a collection on compound flooding, where drivers such as high river flow and coastal water levels coincide. It highlights what still makes these hazards hard to project: interdependent drivers, a changing climate and deep model uncertainty."
+
+[[publication]]
+title = "Data analysis and exploration with scientific workflows"
+year = "2022"
+type = "Book chapter"
+topics = ["Data Mining", "Flood Modelling", "AI / Machine Learning"]
+authors = "Dransch, D., Eggert, D., Abraham, N., Bouwer, L. M., Brix, H., Callies, U., Kalbacher, T., Lüdtke, S., Merz, B., Nam, C., Nixdorf, E., Rabe, D., Rechid, D., Schröter, K., Tiedje, B., Wendi, D., & Wichert, V."
+source = "SpringerBriefs in Earth System Sciences, pp. 55–84. Springer"
+url = "https://doi.org/10.1007/978-3-030-99546-1_5"
+summary = "Shows how geoscientists and computer scientists can build reusable, connected analysis workflows together, demonstrated with the Flood Event Explorer developed in the Digital Earth project."
+
+[[publication]]
+title = "El Niño Southern Oscillation (ENSO)-induced hydrological anomalies in central Chile"
+year = "2022"
+type = "Preprint"
+topics = ["Water Resources", "Rainfall"]
+authors = "van Dongen, R., Scherler, D., Wendi, D., Deal, E., Mao, L., Marwan, N., & Meier, C. I."
+source = "EGUsphere [preprint]"
+url = "https://doi.org/10.5194/egusphere-2022-1234"
+summary = "Uses daily records from 178 river stations to show how El Niño and La Niña reshape river flow in Chile. The semi-arid north reacts most strongly, while snowmelt delays and dampens the response, so water managers need different strategies for different catchments."
+
+[[publication]]
+title = "floodsimilarity – a Python module to compute the similarity between multiple flood events"
+year = "2022"
+type = "Software"
+topics = ["Data Mining", "Flood Modelling"]
+authors = "Lüdtke, S., Eggert, D., Wendi, D., & Schröter, K."
+source = "GFZ Data Services [software]"
+url = "https://doi.org/10.5880/GFZ.4.4.2022.001"
+summary = "Open-source Python package for computing flood indices and comparing flood events with each other. It powers the similarity analysis in the Digital Earth Flood Event Explorer."
+
+[[publication]]
+title = "A process-based framework to characterize and classify runoff events: The event typology of Germany"
+year = "2020"
+type = "Journal article"
+topics = ["Flood Modelling", "Rainfall", "Data Mining"]
+authors = "Tarasova, L., Basso, S., Wendi, D., Viglione, A., Kumar, R., & Merz, R."
+source = "Water Resources Research, 56(5), e2019WR026951"
+url = "https://doi.org/10.1029/2019WR026951"
+summary = "Classifies runoff events by what caused them, combining rainfall patterns with snow cover, frozen soil and soil moisture. Applied to about 180,000 events in 392 German catchments, it reveals six regions with distinct runoff behaviour."
+
+[[publication]]
+title = "Novel quantification method for hydrograph similarity"
+year = "2020"
+type = "Book chapter"
+topics = ["Flood Modelling", "Data Mining"]
+authors = "Wendi, D., Merz, B., & Marwan, N."
+source = "Advances in Hydroinformatics, Springer Water, pp. 727–734. Springer"
+url = "https://doi.org/10.1007/978-981-15-5436-0_56"
+summary = "Presents a method to quantify how similar flood hydrographs are, a theme explored in depth in the 2019 Water Resources Research article."
+
+[[publication]]
+title = "Flash-floods: More often, more severe, more damaging? An analysis of hydro-geo-environmental conditions and anthropogenic impacts"
+year = "2020"
+type = "Book chapter"
+topics = ["Flood Modelling", "Climate Risks", "Geomorphology"]
+authors = "Bronstert, A., Crisologo, I., Heistermann, M., Ozturk, U., Vogel, K., & Wendi, D."
+source = "Climate Change, Hazards and Adaptation Options, Climate Change Management, pp. 225–244. Springer"
+url = "https://doi.org/10.1007/978-3-030-37425-9_12"
+summary = "Asks whether flash floods are becoming more frequent, severe and damaging, weighing natural catchment conditions against human influence."
+
+[[publication]]
+title = "El Niño-Southern Oscillation (ENSO) controls on mean streamflow and streamflow variability in Central Chile"
+year = "2020"
+type = "Conference abstract"
+topics = ["Water Resources", "Rainfall"]
+authors = "van Dongen, R., Scherler, D., Wendi, D., Deal, E., Meier, C., Marwan, N., & Mao, L."
+source = "EGU General Assembly 2020, EGU2020-14011"
+url = "https://doi.org/10.5194/egusphere-egu2020-14011"
+summary = "Early results of the Chile study, based on around 200 river stations: El Niño raises annual streamflow, with slow snowmelt creating a time lag between rainfall and river response."
+
+[[publication]]
+title = "Assessing hydrograph similarity and rare runoff dynamics by cross recurrence plots"
+year = "2019"
+type = "Journal article"
+topics = ["Flood Modelling", "Non-linear Dynamics", "Data Mining"]
+authors = "Wendi, D., Merz, B., & Marwan, N."
+source = "Water Resources Research, 55(6), 4704–4726"
+url = "https://doi.org/10.1029/2018WR024111"
+summary = "Compares floods by how they unfold over time, not only by their peak. Borrowing cross recurrence plots from complex systems science, it measures how similar two flood events are and flags those with rare dynamics that conventional indicators can miss."
+
+[[publication]]
+title = "Deriving intensity–duration–frequency (IDF) curves using downscaled in situ rainfall assimilated with remote sensing data"
+year = "2019"
+type = "Journal article"
+topics = ["Rainfall", "Satellite EO"]
+authors = "Sun, Y., Wendi, D., Kim, D. E., & Liong, S.-Y."
+source = "Geoscience Letters, 6, 17"
+url = "https://doi.org/10.1186/s40562-019-0147-x"
+summary = "Engineers need sub-daily rainfall records to design drainage, but many places only have daily data. Using satellite rainfall to split daily records into hourly ones cut the error of Singapore's design rainfall curves by over 70% on average."
+
+[[publication]]
+title = "Recurrence plots and quantification analysis of flood runoff dynamics"
+year = "2019"
+type = "PhD thesis"
+topics = ["Flood Modelling", "Non-linear Dynamics", "Data Mining"]
+authors = "Wendi, D."
+source = "Doctoral dissertation, University of Potsdam"
+url = "https://doi.org/10.25932/publishup-43191"
+summary = "Develops recurrence analysis into a tool for flood research: treating each flood as a trajectory makes it possible to compare events, measure their similarity and detect rare runoff dynamics."
+
+[[publication]]
+title = "A case-study based analysis of the specific characteristics of a compound rain-storm / flash-flood / debris flow event: Influences of hydro-geo-environmental conditions and anthropogenic impacts"
+year = "2019"
+type = "Conference abstract"
+topics = ["Flood Modelling", "Climate Risks", "Geomorphology", "Rainfall"]
+authors = "Bronstert, A., Heistermann, M., Laudan, J., Öztürk, U., & Wendi, D."
+source = "EGU General Assembly 2019, EGU2019-7419"
+url = "https://meetingorganizer.copernicus.org/EGU2019/EGU2019-7419.pdf"
+summary = "Asks how far human influence explains the Braunsbach disaster. Climate change, land use and river engineering matter, but even natural conditions would have produced an extreme flash flood."
+
+[[publication]]
+title = "Extended recurrence plot and quantification for noisy continuous dynamical systems"
+year = "2018"
+type = "Journal article"
+topics = ["Non-linear Dynamics"]
+authors = "Wendi, D., & Marwan, N."
+source = "Chaos: An Interdisciplinary Journal of Nonlinear Science, 28(8), 085722"
+url = "https://doi.org/10.1063/1.5025485"
+summary = "Measurement noise breaks up the patterns that recurrence analysis relies on and can lead to misleading conclusions. This paper extends the method to tolerate those distortions, so that predictable behaviour can still be recognised in noisy real-world data."
+
+[[publication]]
+title = "Forensic hydro-meteorological analysis of an extreme flash flood: The 2016-05-29 event in Braunsbach, SW Germany"
+year = "2018"
+type = "Journal article"
+topics = ["Flood Modelling", "Rainfall", "Geomorphology"]
+authors = "Bronstert, A., Agarwal, A., Boessenkool, B., Crisologo, I., Fischer, M., Heistermann, M., Köhn-Reich, L., López-Tarazón, J. A., Moran, T., Ozturk, U., Reinhardt-Imjela, C., & Wendi, D."
+source = "Science of the Total Environment, 630, 977–991"
+url = "https://doi.org/10.1016/j.scitotenv.2018.02.241"
+summary = "Reconstructs the Braunsbach flash flood from scattered evidence, like a forensic investigation. The flood exceeded the region's design guidelines by a factor of about 10, and the damage came from cascading processes rather than any single cause."
+
+[[publication]]
+title = "Rare flash floods and debris flows in southern Germany"
+year = "2018"
+type = "Journal article"
+topics = ["Geomorphology", "Flood Modelling", "Rainfall"]
+authors = "Ozturk, U., Wendi, D., Crisologo, I., Riemer, A., Agarwal, A., Vogel, K., López-Tarazón, J. A., & Korup, O."
+source = "Science of the Total Environment, 626, 941–952"
+url = "https://doi.org/10.1016/j.scitotenv.2018.01.172"
+summary = "Follows the sediment behind the Braunsbach disaster: 42,000 m³ of debris from a 6 km² catchment, mostly from some 50 landslides and channel erosion. It shows that gentle landscapes can produce debris flows that flood-hazard appraisals overlook."
+
+[[publication]]
+title = "In search of determinism-sensitive region to avoid artefacts in recurrence plots"
+year = "2018"
+type = "Journal article"
+topics = ["Non-linear Dynamics"]
+authors = "Wendi, D., Marwan, N., & Merz, B."
+source = "International Journal of Bifurcation and Chaos, 28(1), 1850007"
+url = "https://doi.org/10.1142/S0218127418500074"
+summary = "Recurrence plots can show patterns that come from poorly chosen settings rather than from the data. Comparing a signal with a randomly shuffled copy of itself reveals which parameter settings can be trusted."
+
+[[publication]]
+title = "Projected impacts of climate change on stream flow and groundwater of Nee Soon freshwater swamp forest, Singapore"
+year = "2018"
+type = "Journal article"
+topics = ["Water Resources", "Climate Risks", "Forecasting"]
+authors = "Sun, Y., Kim, D. E., Wendi, D., Doan, D. C., Raghavan, S. V., Jiang, Z., & Liong, S. Y."
+source = "Gardens' Bulletin Singapore, 70(Suppl. 1), 175–190"
+url = "https://doi.org/10.26492/gbs70(suppl.1).2018-09"
+summary = "Runs regional climate projections through an eco-hydrological model of Singapore's last patch of primary freshwater swamp forest, and considers management strategies to keep water conditions suitable for its plants and animals."
+
+[[publication]]
+title = "Flood modelling framework for Kuching City, Malaysia: Overcoming the lack of data"
+year = "2018"
+type = "Book chapter"
+topics = ["Flood Modelling", "AI / Machine Learning"]
+authors = "Kim, D., Sun, Y., Wendi, D., Jiang, Z., Liong, S.-Y., & Gourbesville, P."
+source = "Advances in Hydroinformatics, Springer Water, pp. 559–568. Springer"
+url = "https://doi.org/10.1007/978-981-10-7218-5_39"
+summary = "Sets out a flood modelling framework for Kuching, a city where the data such models normally need are scarce."
+
+[[publication]]
+title = "The recurrence of unseasonable and rare flood dynamics"
+year = "2018"
+type = "Conference abstract"
+topics = ["Flood Modelling", "Non-linear Dynamics", "Data Mining"]
+authors = "Wendi, D., Marwan, N., & Merz, B."
+source = "EGU General Assembly 2018, EGU2018-18109"
+url = "https://meetingorganizer.copernicus.org/EGU2018/EGU2018-18109.pdf"
+summary = "Argues that a flood can be rare in how it develops even when its peak is ordinary, and proposes recurrence analysis to spot unusual or out-of-season floods that peak statistics overlook."
+
+[[publication]]
+title = "The importance of hydrological signature and its recurring dynamics"
+year = "2017"
+type = "Conference abstract"
+topics = ["Non-linear Dynamics", "Flood Modelling"]
+authors = "Wendi, D., Marwan, N., & Merz, B."
+source = "AGU Fall Meeting 2017, NG43A-0132"
+url = "https://ui.adsabs.harvard.edu/abs/2017AGUFMNG43A0132W/abstract"
+summary = "Looks at hydrological signatures, the characteristic features of river flow, and how their dynamics recur over time."
+
+[[publication]]
+title = "The Braunsbach flashflood of May 29, 2016: A forensic analysis of the meteorological origin and the hydrological development an extreme hydro-meteorological event"
+year = "2017"
+type = "Conference abstract"
+topics = ["Flood Modelling", "Rainfall"]
+authors = "Bronstert, A., Agarwal, A., Boessenkool, B., Fischer, M., Heistermann, M., Köhn-Reich, L., Moran, T., & Wendi, D."
+source = "EGU General Assembly 2017, EGU2017-2942"
+url = "https://meetingorganizer.copernicus.org/EGU2017/EGU2017-2942.pdf"
+summary = "Reconstructs a two-hour flood that no instrument measured on site, using weather radar, nearby stations and three independent estimates of peak flow. The rainfall had a return period of more than 100 years."
+
+[[publication]]
+title = "A retrospective analysis of the flash flood in Braunsbach on May 29th, 2016"
+year = "2017"
+type = "Conference abstract"
+topics = ["Flood Modelling", "Geomorphology", "Climate Risks"]
+authors = "Laudan, J., Öztürk, U., Sieg, T., Wendi, D., Riemer, A., Agarwal, A., Rözer, V., Korup, O., Thieken, A. H., & Vogel, K."
+source = "EGU General Assembly 2017, EGU2017-13464"
+url = "https://meetingorganizer.copernicus.org/EGU2017/EGU2017-13464.pdf"
+summary = "Traces the full chain from heavy rain to building damage. Rubble, trees and cars carried by the water caused more damage than clear water would have, so hazard assessments should account for sediment."
+
+[[publication]]
+title = "An innovative approach to improve SRTM DEM using multispectral imagery and artificial neural network"
+year = "2016"
+type = "Journal article"
+topics = ["Satellite EO", "AI / Machine Learning"]
+authors = "Wendi, D., Liong, S.-Y., Sun, Y., & Doan, C. D."
+source = "Journal of Advances in Modeling Earth Systems, 8(2), 691–702"
+url = "https://doi.org/10.1002/2015MS000536"
+summary = "Free global elevation data are unreliable under forest because the radar does not penetrate dense vegetation well. Training a neural network with Landsat 8 imagery cut the elevation error in two Singapore test areas by about 68% and 52%."
+
+[[publication]]
+title = "Technical note: Application of artificial neural networks in groundwater table forecasting – a case study in a Singapore swamp forest"
+year = "2016"
+type = "Journal article"
+topics = ["AI / Machine Learning", "Forecasting", "Water Resources"]
+authors = "Sun, Y., Wendi, D., Kim, D. E., & Liong, S.-Y."
+source = "Hydrology and Earth System Sciences, 20(4), 1405–1412"
+url = "https://doi.org/10.5194/hess-20-1405-2016"
+summary = "Forecasts groundwater levels from just rainfall and nearby reservoir levels, without a data-hungry physical model. The neural network is accurate one day ahead, with performance declining at three and seven days."
+
+[[publication]]
+title = "Die Sturzflut in Braunsbach, Mai 2016: Eine Bestandsaufnahme und Ereignisbeschreibung"
+year = "2016"
+type = "Report"
+topics = ["Flood Modelling", "Geomorphology", "Rainfall"]
+authors = "Agarwal, A., Boessenkool, B., Fischer, M., Hahn, I., Köhn, L., Laudan, J., Moran, T., Öztürk, U., Riemer, A., Rözer, V., Sieg, T., Vogel, K., Wendi, D., Bronstert, A., & Thieken, A. H."
+source = "NatRiskChange research training group, University of Potsdam [in German]"
+url = "http://gfzpublic.gfz-potsdam.de/pubman/item/escidoc:1659896"
+summary = "First stocktake of the Braunsbach flash flood, when around 100 mm of rain fell within two hours. It documents the rainfall, the landslides that fed over 8,000 m³ of debris into the stream, and the resulting damage to buildings."
+
+[[publication]]
+title = "Identifying changes of complex flood dynamics with recurrence analysis"
+year = "2016"
+type = "Conference abstract"
+topics = ["Flood Modelling", "Non-linear Dynamics"]
+authors = "Wendi, D., Merz, B., & Marwan, N."
+source = "AGU Fall Meeting 2016, NG41A-1727"
+url = "https://ui.adsabs.harvard.edu/abs/2016AGUFMNG41A1727W/abstract"
+summary = "Applies recurrence analysis to identify changes in complex flood behaviour."
+
+[[publication]]
+title = "A hydro-geomorphological disaster: Braunsbach flood 2016"
+year = "2016"
+type = "Conference abstract"
+topics = ["Geomorphology", "Flood Modelling"]
+authors = "Wendi, D., Öztürk, U., Riemer, A., Agarwal, A., Hahn, I., López-Tarazón, J. A., & Korup, O."
+source = "AGU Fall Meeting 2016, EP33D-1020"
+url = "https://ui.adsabs.harvard.edu/abs/2016AGUFMEP33D1020W/abstract"
+summary = "Presents the 2016 Braunsbach flood as a combined water and landscape disaster, ahead of the detailed journal articles published in 2018."
+
+[[publication]]
+title = "Novel flood detection and analysis method using recurrence property"
+year = "2016"
+type = "Conference abstract"
+topics = ["Flood Modelling", "Non-linear Dynamics", "Data Mining"]
+authors = "Wendi, D., Merz, B., & Marwan, N."
+source = "EGU General Assembly 2016, EGU2016-10678"
+url = "https://meetingorganizer.copernicus.org/EGU2016/EGU2016-10678.pdf"
+summary = "An early step in the PhD research: changes in flood hazard are hard to detect because climate, land use and flood defences mask each other, and recurrence plots offer a way to find typical patterns in German flood records."
+
+[[publication]]
+title = "Development and application of an integrated hydrological model for Singapore freshwater swamp forest"
+year = "2016"
+type = "Conference paper"
+topics = ["Water Resources", "Satellite EO", "Climate Risks", "Forecasting"]
+authors = "Sun, Y., Wendi, D., Kim, D. E., & Liong, S.-Y."
+source = "Procedia Engineering, 154, 1002–1009"
+url = "https://doi.org/10.1016/j.proeng.2016.07.589"
+summary = "Builds a combined surface and groundwater model of the protected Nee Soon Swamp Forest. With monitoring stations restricted, it fills the gaps with satellite data and tests future climate scenarios."
+
+[[publication]]
+title = "NDVI with artificial neural networks for SRTM elevation model improvement – Hydrological model application"
+year = "2014"
+type = "Conference paper"
+topics = ["Satellite EO", "AI / Machine Learning", "Flood Modelling"]
+authors = "Wendi, D., Sun, Y., Doan, C. D., Liong, S.-Y., Sanders, R., & Fewtrell, T."
+source = "International Conference on Hydroinformatics 2014, CUNY Academic Works"
+url = "https://academicworks.cuny.edu/cc_conf_hic/162"
+summary = "The forerunner of the 2016 elevation study: uses a satellite vegetation index and neural networks to correct free elevation data, and examines what that means for hydrological models."
+
+[[publication]]
+title = "Assessing and managing water scarcity within the Nile River Transboundary Basin"
+year = "2012"
+type = "Conference abstract"
+topics = ["Water Resources", "Climate Risks", "Forecasting"]
+authors = "Butts, M. B., Wendi, D., Jessen, O. Z., & Riegels, N. D."
+source = "EGU General Assembly 2012, EGU2012-11232"
+url = "https://meetingorganizer.copernicus.org/EGU2012/EGU2012-11232.pdf"
+summary = "A first screening of climate change impacts on the Nile's water balance. Flows may rise slightly by 2030 and fall significantly by the end of the century, but the uncertainty is large, which makes adaptive capacity essential."

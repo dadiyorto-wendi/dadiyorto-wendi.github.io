@@ -5,6 +5,9 @@
       <img src="{{about.avatar}}" alt="{{about.name}}" width="80">
     </figure>
     <div class="info-content">
+      {% if about.honorific %}
+      <p class="honorific">{{about.honorific}}</p>
+      {% endif %}
       <h1 class="name" title="{{about.name}}">{{about.name}}</h1>
       <!-- Displaying multiple roles -->
       <ul class="roles-list">
@@ -28,7 +31,7 @@
         </div>
         <div class="contact-info">
           <p class="contact-title">Email</p>
-          <a href="mailto:{{about.email}}" class="contact-link">{{about.email}}</a>
+          <a href="#" class="contact-link" data-email="{{about.email}}">{{about.email | replace('[at]', '<wbr>[at]')}}</a>
         </div>
       </li>
       <li class="contact-item">
@@ -40,12 +43,23 @@
           <address>{{about.location}}</address>
         </div>
       </li>
+      {% if about.status %}
+      <li class="contact-item">
+        <div class="icon-box">
+          <ion-icon name="id-card-outline"></ion-icon>
+        </div>
+        <div class="contact-info">
+          <p class="contact-title">Status in Germany</p>
+          <p class="contact-text">{{about.status}}</p>
+        </div>
+      </li>
+      {% endif %}
     </ul>
     <div class="separator"></div>
     <ul class="social-list">
       {% for red, url in social.items() %}
       <li class="social-item">
-        <a href="{{url}}" class="social-link" target="_blank">
+        <a href="{{url}}" class="social-link" target="_blank" rel="noopener" aria-label="{{red | replace('logo-', '')}}">
           <ion-icon name="{{red}}"></ion-icon>
         </a>
       </li>

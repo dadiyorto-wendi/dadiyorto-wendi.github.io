@@ -5,22 +5,56 @@ enabled = true # false
 
 ################ Skills #########################
 #################################################
-[[skills]]
-title = "Climate & Flood Risk Modelling"
-icon = "./config/assets/icons/gear.svg"
-text = "Design climate and flood risk models linking historical data, scenarios, and actionable insights."
+# icon = an ionicon name (https://ionic.io/ionicons) or a path to an .svg file
 
 [[skills]]
-title = "Geospatial Data Science"
-icon = "./config/assets/icons/compass.svg"
-text = "Deliver geospatial analyses, mapping, and risk overlays for data-driven decisions."
+title = "Data Science"
+icon = "stats-chart-outline"
 
 [[skills]]
-title = "Hydrology & Water Resources"
-icon = "./config/assets/icons/mobile.svg"
-text = "Lead hydrological studies on water resources, flood hydrology, and coastal impacts."
+title = "Machine Learning"
+icon = "hardware-chip-outline"
 
 [[skills]]
-title = "Project & Product Leadership"
-icon = "./config/assets/icons/team.svg"
-text = "Manage interdisciplinary teams and coordinate stakeholders to deliver climate resilience products."
+title = "AI Agent"
+icon = "sparkles-outline"
+
+[[skills]]
+title = "Climate Risk Assessment"
+icon = "thunderstorm-outline"
+
+[[skills]]
+title = "Environmental Impact Assessment"
+icon = "leaf-outline"
+
+[[skills]]
+title = "Non-linear Dynamics"
+icon = "infinite-outline"
+
+[[skills]]
+title = "GIS"
+icon = "map-outline"
+
+[[skills]]
+title = "Satellite Imagery"
+icon = "./config/assets/icons/satellite.svg"
+
+[[skills]]
+title = "Time Series Analysis"
+icon = "pulse-outline"
+
+[[skills]]
+title = "Hydrology"
+icon = "rainy-outline"
+
+[[skills]]
+title = "Water Management"
+icon = "water-outline"
+
+[[skills]]
+title = "Cross-disciplinary Research"
+icon = "git-network-outline"
+
+[[skills]]
+title = "Product & Business Development"
+icon = "rocket-outline"

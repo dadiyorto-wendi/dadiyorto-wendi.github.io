@@ -5,12 +5,13 @@ enabled = true
 
 ############### Technologies ####################
 #################################################
+# The name on the left is shown under the icon
 [technologies]
-python = "./config/assets/icons/python.svg"
+Python = "./config/assets/icons/python.svg"
 pandas = "./config/assets/icons/pandas.svg"
-jupyter = "./config/assets/icons/jupyter.svg"
-ai = "./config/assets/icons/ai.svg"
-git = "./config/assets/icons/git.svg"
-mongodb = "./config/assets/icons/mongodb.svg"
-html = "./config/assets/icons/html.svg"
-linux = "./config/assets/icons/linux.svg"
+Jupyter = "./config/assets/icons/jupyter.svg"
+QGIS = "./config/assets/icons/qgis.svg"
+Git = "./config/assets/icons/git.svg"
+MongoDB = "./config/assets/icons/mongodb.svg"
+HTML = "./config/assets/icons/html.svg"
+Linux = "./config/assets/icons/linux.svg"

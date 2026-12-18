@@ -1,4 +1,5 @@
 <!-- portfolio.jinja -->
+{% from 'macros.jinja' import icon %}
 <article class="portfolio" data-page="portfolio">
 
   <header>
@@ -54,19 +55,21 @@
       {% for project in projects.project %}
 
       <li class="project-item  active" data-filter-item data-category="{{project.category | lower}}">
-        <a href="{{project.url}}" target="_blank">
+        <a{% if project.url %} href="{{project.url}}" target="_blank" rel="noopener"{% endif %}>
 
-          <figure class="project-img">
+          <figure class="project-img icon-tile">
+            {% if project.url %}
             <div class="project-item-icon-box">
-              <ion-icon name="eye-outline"></ion-icon>
+              <ion-icon name="open-outline"></ion-icon>
             </div>
+            {% endif %}
 
-            <img src="{{project.image}}" alt="{{project.title}}" loading="lazy">
+            {{ icon(project.icon) }}
           </figure>
 
           <h3 class="project-title">{{project.title}}</h3>
 
-          <p class="project-category">{{project.category}}</p>
+          <p class="project-category">{{project.client}}</p>
 
         </a>
       </li>

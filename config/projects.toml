@@ -1,29 +1,63 @@
-[[project]]
-title = "Consultant – Reos Partners"
-category = "Consultancy"
-image = "./config/assets/projects/project-1.jpg"
-url = "https://reospartners.com"
+# icon = an ionicon name (https://ionic.io/ionicons) or a path to an .svg file
+# url is optional: without it the card is shown but not clickable
 
 [[project]]
-title = "Consultant – Asia Group Advisors"
-category = "Consultancy"
-image = "./config/assets/projects/project-2.png"
-url = "https://agasean.com"
+title = "Hydrological Analysis Toolkits (HAT) and QGIS plugins"
+client = "ECMWF"
+category = "Earth Observation"
+icon = "water-outline"
+url = "https://github.com/ecmwf/hat"
 
 [[project]]
-title = "Consultant – Tropical Marine Science Institute"
-category = "Consultancy"
-image = "./config/assets/projects/project-3.jpg"
-url = "https://www.tmsi.nus.edu.sg"
+title = "EO workflows for drought, wildfire and algal bloom"
+client = "EUMETSAT"
+category = "Earth Observation"
+icon = "flame-outline"
+url = "https://www.eumetsat.int/"
 
 [[project]]
-title = "Consultant – Centre for International Law (NUS)"
-category = "Consultancy"
-image = "./config/assets/projects/project-4.png"
-url = "https://cil.nus.edu.sg"
+title = "Severe weather scheme / warning system"
+client = "JNCC"
+category = "Earth Observation"
+icon = "snow-outline"
+url = "https://jncc.gov.uk/our-work/severe-weather-scheme/"
 
 [[project]]
-title = "Consultant – European Joint Master in Water & Coastal Management"
-category = "Teaching"
-image = "./config/assets/projects/project-5.png"
-url = "https://eacea.ec.europa.eu/erasmus-plus/library/european-education-area_en"
+title = "Copernicus Climate Services quality assurance"
+client = "ECMWF"
+category = "Earth Observation"
+icon = "shield-checkmark-outline"
+url = "https://climate.copernicus.eu/"
+
+[[project]]
+title = "Agrivoltaics analytics and decision support"
+client = "Sunjul"
+category = "Climate Risk"
+icon = "sunny-outline"
+
+[[project]]
+title = "Risk Filter Suite"
+client = "World Wildlife Fund (WWF)"
+category = "Climate Risk"
+icon = "leaf-outline"
+url = "https://riskfilter.org/"
+
+[[project]]
+title = "Climate risk assessments for banking and mining"
+client = "Climate Risk Services"
+category = "Climate Risk"
+icon = "stats-chart-outline"
+
+[[project]]
+title = "Digital Earth: near real-time flood risk forecasting"
+client = "Helmholtz - GFZ"
+category = "Research"
+icon = "earth-outline"
+url = "https://www.digitalearth-hgf.de/"
+
+[[project]]
+title = "NatRiskChange: big data mining of climate hazards"
+client = "University of Potsdam"
+category = "Research"
+icon = "thunderstorm-outline"
+url = "https://www.uni-potsdam.de/en/natriskchange"

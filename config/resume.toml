@@ -1,163 +1,178 @@
-############## Education config #################
-#################################################
-[[education]]
-title = "B.Eng. Civil Engineering (Exchange)"
-timeline = "Mar 2009 — Mar 2010"
-where = "Grenoble INP - INPG, Grenoble, France"
-description = "Engineering exchange program focused on hydrology, hydraulics, and modelling."
-
-[[education]]
-title = "B.Eng. Civil Engineering"
-timeline = "2010 — 2012"
-where = "National University of Singapore"
-description = "Civil engineering degree specializing in hydrology and hydraulics."
-
-[[education]]
-title = "Erasmus Mundus MSc in Hydrology and Water Management (EUROAQUAE)"
-timeline = "Sep 2012 — 2014"
-where = "University of Nice Sophia Antipolis, France"
-description = "Joint MSc with emphasis on hydro-informatics, water management, and coastal systems."
-
-[[education]]
-title = "Erasmus Mundus MSc in Hydrology and Water Management (EUROAQUAE)"
-timeline = "Sep 2012 — 2014"
-where = "University of Potsdam, Potsdam, Germany"
-description = "Advanced training in flood modelling and coupled hydrological systems."
-
-[[education]]
-title = "Engineering PhD in Hydrology"
-timeline = "Sep 2015 — Sep 2018"
-where = "University of Potsdam, Potsdam, Germany"
-description = "Doctoral research in hydrological modelling and flood risk dynamics."
+# Content follows the CV (main_newcolor.tex). Entries are listed newest first
+# and shown in the order they are written here.
+#
+# Every entry takes: title, timeline, where
+# Optional:          location, description, points (a list of bullets)
+# Text may contain HTML links: <a href='https://...'>label</a>
 
 ############## Experience config ################
 #################################################
 [[experience]]
-title = "Research Engineer"
-timeline = "2013 — Jan 2015"
-where = "National University of Singapore, Singapore"
-description = "Performed coastal hydrodynamic simulations and GIS-based flood exposure analyses across Southeast Asia."
+title = "Geoscience Lead"
+timeline = "Jan 2025 – Present"
+where = "Freelance Contractor under Oxidian Ltd (UK) and Oxidian EU Ltd (Ireland)"
+location = "Berlin, Germany"
+description = "Led the development of Earth Observation (EO) tools for <a href='https://www.ecmwf.int/'>ECMWF</a>, <a href='https://www.eumetsat.int/'>EUMETSAT</a>, and <a href='https://www.jncc.gov.uk/'>JNCC</a> for the following projects:"
+points = [
+  "<b>ECMWF:</b> <a href='https://github.com/ecmwf/hat'>Hydrological Analysis Toolkits (HAT)</a> and QGIS plugins to analyse and visualise hydrological model outputs and related data from the Copernicus DestinE platform.",
+  "<b>EUMETSAT:</b> Cloud-optimised EO data workflows through use cases for European drought, wildfire, and marine algal bloom using various Copernicus EO data and infrastructure services.",
+  "<b>JNCC:</b> Pilot EO-based <a href='https://jncc.gov.uk/our-work/severe-weather-scheme/'>severe weather scheme / warning system</a> to detect and alert on frozen ground and snow cover for wildlife conservation in the UK.",
+  "<b>ECMWF:</b> Quality assessment and assurance of <a href='https://climate.copernicus.eu/'>Copernicus Climate Services</a> datasets, applications, learning resources and training Jupyter notebooks.",
+]
 
 [[experience]]
-title = "Research Associate"
-timeline = "2013 — Jan 2015"
-where = "Earth Observatory of Singapore, Singapore"
-description = "Identified vulnerabilities and potential hydrological impacts from natural hazards across Indonesia."
+title = "Cofounder and Chief Scientific Director"
+timeline = "Aug 2022 – Feb 2026"
+where = "Sunjul GmbH (DE) & Sunjul Ltd (UK)"
+location = "Berlin, Germany"
+description = "Co-founded Sunjul, a SaaS provider for agrivoltaics data analytics and decision support systems. As technical and scientific director, I spearheaded product development for climate resilient farming and sustainable solar solutions."
 
 [[experience]]
-title = "Scientific Assistant"
-timeline = "Sep 2015 — Aug 2016"
-where = "University of Potsdam, Potsdam, Germany"
-description = "Developed vulnerability datasets for flood modelling within coupled data workflows."
-
-[[experience]]
-title = "Research Scientist"
-timeline = "Mar 2016 — Oct 2016"
-where = "Deltares, Singapore"
-description = "Analyzed cropland flood exposure in Indonesia to improve regional disaster resilience insights."
-
-[[experience]]
-title = "Scientific Officer"
-timeline = "Aug 2017 — Sep 2017"
-where = "Singapore-ETH Centre, Singapore"
-description = "Led maritime study on sea-level rise, flooding, and coastal impacts for Singapore."
-
-[[experience]]
-title = "Scientist"
-timeline = "Aug 2019 — Aug 2021"
-where = "Helmholtz Centre Potsdam GFZ, Germany"
-description = "Advanced risk modeling for disaster analysis with real-time risk and loss calculations."
+title = "Partnership and Engagement Officer"
+timeline = "Jan 2024 – Jun 2025"
+where = "World Wildlife Fund (WWF)"
+location = "Berlin, Germany"
+description = "Led the global partnership and engagement of <a href='https://riskfilter.org/'>Risk Filter Suite</a>, a climate risk assessment tool, fostering capacity building within WWF offices worldwide and private sectors to manage their climate, biodiversity and water risk."
 
 [[experience]]
 title = "Lead Climate Data Scientist"
-timeline = "Sep 2021 — Jul 2022"
-where = "Climate Risk Services, Germany"
-description = "Developed climate and flood risk models, supervised operations, and drove product development."
+timeline = "Aug 2021 – Aug 2022"
+where = "Climate Risk Services"
+location = "Amsterdam, The Netherlands"
+description = "Led the development and provision of global climate risk assessments for the banking and mining industry, accounting across their supply chain and investment portfolios, aligned towards ECB climate finance disclosure."
 
 [[experience]]
-title = "Cofounder & CSO/CTO"
-timeline = "Aug 2022 — Present"
-where = "Sunjul GmbH (DE & UK), Germany"
-description = "Co-founded a climate risk and solar energy startup building SaaS products for climate-smart solar PV analytics and action support."
+title = "Scientist for Helmholtz - Digital Earth Project"
+timeline = "Jul 2019 – Mar 2021"
+where = "Helmholtz - German Research Centre for Geosciences (GFZ)"
+location = "Potsdam, Germany"
+description = "Led one of the <a href='https://www.digitalearth-hgf.de/'>Digital Earth</a> work packages that integrate hydrology tools and process chain models of climate hazards across Helmholtz centres; co-developed a German-wide near real-time flood risk forecasting model and a flood defence infrastructure detection model using machine learning and EO data."
 
 [[experience]]
-title = "Consultant"
-timeline = "Sep 2022"
-where = "Reos Partners, Singapore"
-description = "Mapped Singapore's climate tech and entrepreneurship ecosystem to highlight opportunities for founders."
+title = "PhD and Postdoctoral Researcher"
+timeline = "Oct 2015 – Jun 2019"
+where = "University of Potsdam under <a href='https://www.uni-potsdam.de/en/natriskchange'>DFG NatRiskChange Group</a>"
+location = "Potsdam, Germany"
+description = "Developed a novel big data mining tool to assess complex and non-linear space-time characteristics of flood, drought, and compounding and cascading climate hazards."
 
 [[experience]]
-title = "Consultant"
-timeline = "Nov 2022"
-where = "Asia Group Advisors (AGA), Singapore"
-description = "Assessed climate risk, flood vulnerability, and protective infrastructure across Indonesian provinces."
+title = "Project Manager and Research Engineer"
+timeline = "Dec 2011 – Sep 2015"
+where = "Tropical Marine Science Institute (TMSI) - National University of Singapore (NUS)"
+location = "Singapore"
+description = "Developed climate change hazard risk assessments of coastal and inland floods in cities of Singapore, Malaysia, Indonesia and Vietnam using EO, numerical models and climate projections for reinsurance and governmental boards."
 
-[[experience]]
-title = "Consultant"
-timeline = "2016"
-where = "Centre for International Law, National University of Singapore"
-description = "Co-authored the national assessment of Singapore's sea-level rise and flood hazards (Singapore Vulnerability Study II)."
-
-[[experience]]
-title = "Consultant"
-timeline = "2015 — 2016"
-where = "Tropical Marine Science Institute (TMSI), National University of Singapore"
-description = "Reviewed hydrology and flood hazard and risk technical report for Tropical Storm Vamei mitigation."
-
-[[experience]]
-title = "Consultant"
-timeline = "2014 — 2016"
-where = "European Joint Master in Water and Coastal Management"
-description = "Delivered curriculum on hydrological and flood modelling for postgraduate cohorts."
-
-############## Skills config ####################
+############## Education config #################
 #################################################
-[skills]
-title = "Key Skills"
-enabled = true
-show_bar = true
-show_value = true
+[[education]]
+title = "PhD in Hydrology"
+timeline = "Oct 2015 – Sep 2018"
+where = "University of Potsdam"
+location = "Potsdam, Germany"
 
-[[skill]]
-title = "Climate & Flood Risk Modelling"
-value = "95%"
+[[education]]
+title = "MSc in Hydroinformatics & Water Management"
+timeline = "Sep 2009 – Sep 2011"
+where = "University of Nice (France), Newcastle University (UK), UPC-BarcelonaTech (Spain)"
+location = "France, UK, and Spain"
 
-[[skill]]
-title = "Geospatial Data Science"
-value = "90%"
+############## Awards config ####################
+#################################################
+[[award]]
+title = "Digital Earth Grant: Enhancing Flood Data Workflows through a Coupled Model Chain"
+timeline = "Jul 2019"
+where = "Helmholtz Association"
+location = "Potsdam, Germany"
 
-[[skill]]
-title = "Hydrology & Water Resources"
-value = "95%"
+[[award]]
+title = "Best Paper Award on Flash Flood (Co-author)"
+timeline = "Feb 2019"
+where = "Climate Change and Natural Hazards Symposium - Padova University"
+location = "Padua, Italy"
 
-[[skill]]
-title = "Statistics & Data Visualization"
-value = "85%"
+[[award]]
+title = "Postdoctoral Research Startup Grant"
+timeline = "Dec 2018"
+where = "Deutsche Forschungsgemeinschaft (DFG)"
+location = "Potsdam, Germany"
 
-[[skill]]
-title = "Big Data, AI & ML"
-value = "85%"
+[[award]]
+title = "Best Student Award in Hydrological Science - Poster"
+timeline = "Aug 2015"
+where = "Asia Oceania Geosciences Society (AOGS)"
+location = "Singapore"
 
-[[skill]]
-title = "Project Management"
-value = "80%"
+[[award]]
+title = "Finalist of Innovation Grant Awards (Satellite Imagery Data Mining)"
+timeline = "Mar 2015"
+where = "Singapore - Massachusetts Institute of Technology (MIT) Alliance for Research and Technology"
+location = "Singapore"
+
+[[award]]
+title = "Guest Flood Modelling Supervisor"
+timeline = "Aug 2013"
+where = "HydroAsia Intensive Research Program"
+location = "Incheon, South Korea"
+
+[[award]]
+title = "EU Commission MSc Full Scholarship"
+timeline = "Mar 2009"
+where = "European Commission"
+location = "Nice, France"
+
+############## Other roles config ###############
+#################################################
+[[role]]
+title = "Topic Editor"
+timeline = "Jul 2020 – Ongoing"
+where = "Frontiers in Water"
+
+[[role]]
+title = "Machine Learning & Flood Risk Consultant"
+timeline = "Oct 2015 – May 2018"
+where = "Tropical Marine Science Institute (TMSI) - National University of Singapore (NUS)"
+
+[[role]]
+title = "Independent Journal Reviewer"
+timeline = "2015 – Ongoing"
+where = "Various International Scientific Journals"
+points = [
+  "Journal of Hydrology",
+  "Water Resources Research (WRR)",
+  "Natural Hazards and Earth System Sciences (NHESS)",
+  "Nonlinear Processes in Geophysics (NPG)",
+  "Regional Environmental Change (REC)",
+  "Journal of Nonlinear Science: Chaos",
+  "International Journal of Remote Sensing",
+]
 
 ############## Language config ##################
 #################################################
+# level is the CV rating, from 1 to 5
 [languages]
 title = "Languages"
 enabled = true
-show_bar = true
-show_value = true
 
 [[language]]
 title = "English"
-value = "100%"
+level = 5
 
 [[language]]
-title = "Indonesian / Malay"
-value = "100%"
+title = "Bahasa Indonesia / Malay"
+level = 5
 
 [[language]]
-title = "Mandarin (spoken)"
-value = "50%"
+title = "Mandarin (Spoken)"
+level = 4
+
+[[language]]
+title = "German"
+level = 3
+
+[[language]]
+title = "Spanish"
+level = 2
+
+[[language]]
+title = "French"
+level = 1

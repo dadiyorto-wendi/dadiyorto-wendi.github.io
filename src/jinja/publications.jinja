@@ -1,48 +1,81 @@
 <!-- publications.jinja -->
+{% from 'macros.jinja' import icon %}
 <article class="publications" data-page="publications">
 
   <header>
-    <h2 class="h2 article-title">publications</h2>
+    <h2 class="h2 article-title">Publications</h2>
   </header>
 
-  <section class="publications-posts">
+  <p class="publications-intro">
+    Choose a topic to see the related publications, and click a title for the details.
+    My publications are also listed on
+    <a href="{{publications.profile}}" target="_blank" rel="noopener">ResearchGate</a>.
+  </p>
 
-    <ul class="publications-posts-list">
+  <ul class="topic-list" aria-label="Filter publications by topic">
+    <li>
+      <button class="topic-btn" data-topic-btn="all" aria-pressed="true">
+        {{ icon('library-outline') }}
+        <span>All</span>
+        <data value="{{publications.publication | length}}">{{publications.publication | length}}</data>
+      </button>
+    </li>
+    {% for topic in publications.topic %}
+    <li>
+      <button class="topic-btn" data-topic-btn="{{topic.name}}" aria-pressed="false">
+        {{ icon(topic.icon) }}
+        <span>{{topic.name}}</span>
+        <data value="{{topic.count}}">{{topic.count}}</data>
+      </button>
+    </li>
+    {% endfor %}
+  </ul>
 
-      {% for post in publications.post %}
+  <p class="publications-status" data-topic-status aria-live="polite">
+    All {{publications.publication | length}} publications
+  </p>
 
-      <li class="publications-post-item">
-        <a href="{{post.url}}" target="_blank">
+  <ol class="pub-list">
+    {% for item in publications.publication %}
 
-          <figure class="publications-banner-box">
-            <img src="{{post.image}}" alt="{{post.title}}" loading="lazy">
-          </figure>
+    <li class="pub-item" data-topics="{{item.topics | join('|')}}">
+      <details>
 
-          <div class="publications-content">
+        <summary>
+          <span class="pub-title">{{item.title}} <span class="pub-year">– {{item.year}}</span></span>
+          <ion-icon name="chevron-down-outline" class="pub-chevron" aria-hidden="true"></ion-icon>
+        </summary>
 
-            <div class="publications-meta">
-              <p class="publications-category">{{post.category}}</p>
+        <div class="pub-details">
 
-              <span class="dot"></span>
+          <p class="pub-type">{{ icon(publications.types[item.type]) }}{{item.type}}</p>
 
-              <time datetime="{{post.datetime}}">{{post.datetime | format_date}}</time>
-            </div>
+          <p class="pub-reference">
+            {{item.authors | replace(publications.highlight, '<b>' ~ publications.highlight ~ '</b>')}}
+            ({{item.year}}). {{item.title}}. <i>{{item.source}}</i>.
+          </p>
 
-            <h3 class="h3 publications-item-title">{{post.title}}</h3>
+          <p class="pub-summary">{{item.summary}}</p>
 
-            <p class="publications-text">
-              {{post.subtitle}}
-            </p>
-
+          <div class="pub-footer">
+            <ul class="pub-topics">
+              {% for topic in item.topics %}
+              <li><button class="pub-topic" data-topic-btn="{{topic}}">{{topic}}</button></li>
+              {% endfor %}
+            </ul>
+            {% if item.url %}
+            <a class="pub-link" href="{{item.url}}" target="_blank" rel="noopener">
+              View publication {{ icon('open-outline') }}
+            </a>
+            {% endif %}
           </div>
 
-        </a>
-      </li>
+        </div>
 
-      {% endfor %}
+      </details>
+    </li>
 
-    </ul>
-
-  </section>
+    {% endfor %}
+  </ol>
 
 </article>

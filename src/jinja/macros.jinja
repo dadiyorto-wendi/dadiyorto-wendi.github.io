@@ -1,0 +1,40 @@
+{# Renders an ionicon by name, or a custom icon when given a path to an .svg file #}
+{% macro icon(name) -%}
+<ion-icon {% if name.endswith('.svg') %}src{% else %}name{% endif %}="{{name}}" aria-hidden="true"></ion-icon>
+{%- endmacro %}
+
+{# One resume section: a heading with its icon, then the list of entries #}
+{% macro timeline(title, icon_name, entries) %}
+  <section class="timeline">
+    <div class="title-wrapper">
+      <div class="icon-box">
+        {{ icon(icon_name) }}
+      </div>
+      <h3 class="h3">{{title}}</h3>
+    </div>
+    <ol class="timeline-list">
+      {% for entry in entries %}
+      <li class="timeline-item">
+        <h4 class="h4 timeline-item-title">{{entry.title}}</h4>
+        <p class="timeline-item-where">{{ icon('./config/assets/icons/institution.svg') }}<span>{{entry.where}}</span></p>
+        <p class="timeline-meta">
+          <span>{{ icon('calendar-outline') }}{{entry.timeline}}</span>
+          {% if entry.location %}
+          <span>{{ icon('location-outline') }}{{entry.location}}</span>
+          {% endif %}
+        </p>
+        {% if entry.description %}
+        <p class="timeline-text">{{entry.description}}</p>
+        {% endif %}
+        {% if entry.points %}
+        <ul class="timeline-text timeline-points">
+          {% for point in entry.points %}
+          <li>{{point}}</li>
+          {% endfor %}
+        </ul>
+        {% endif %}
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+{% endmacro %}
