@@ -1,4 +1,5 @@
 <!-- sidebar.jinja -->
+{% from 'macros.jinja' import icon %}
 <aside class="sidebar" data-sidebar>
   <div class="sidebar-info">
     <figure class="avatar-box">
@@ -57,10 +58,10 @@
     </ul>
     <div class="separator"></div>
     <ul class="social-list">
-      {% for red, url in social.items() %}
+      {% for link in social.link %}
       <li class="social-item">
-        <a href="{{url}}" class="social-link" target="_blank" rel="noopener" aria-label="{{red | replace('logo-', '')}}">
-          <ion-icon name="{{red}}"></ion-icon>
+        <a href="{{link.url}}" class="social-link" target="_blank" rel="noopener" aria-label="{{link.name}}" title="{{link.name}}">
+          {{ icon(link.icon) }}
         </a>
       </li>
       {% endfor %}

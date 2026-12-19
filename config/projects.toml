@@ -10,7 +10,7 @@
 #   or with the text in link.
 # Projects are listed newest first, grouped by employer.
 
-intro = "Projects for intergovernmental agencies, governments, reinsurers, development banks, mining and corporate clients, WWF offices and research consortia, covering Southeast Asia, Europe, Africa, and global supply chains and investment portfolios. Choose a label to see the related projects."
+intro = "Projects for intergovernmental agencies, governments, reinsurers, development banks, mining and corporate clients, WWF offices, research consortia and universities, covering Southeast and East Asia, Europe, Africa, and global supply chains and investment portfolios. Choose a label to see the related projects."
 
 [[topic]]
 name = "Tool / Use Cases Development"
@@ -35,6 +35,10 @@ icon = "./config/assets/icons/satellite.svg"
 [[topic]]
 name = "Data Science"
 icon = "analytics-outline"
+
+[[topic]]
+name = "AI / Machine Learning"
+icon = "hardware-chip-outline"
 
 [[topic]]
 name = "Training & Capacity Building"
@@ -63,7 +67,7 @@ summary = "Cloud-optimised EO data workflows, built through use cases for Europe
 where = "Europe"
 employer = "Oxidian (freelance)"
 period = "2025 – present"
-topics = ["Tool / Use Cases Development", "Satellite Earth Observation (EO)", "Data Science"]
+topics = ["Tool / Use Cases Development", "Satellite Earth Observation (EO)", "Data Science", "AI / Machine Learning"]
 icon = "flame-outline"
 url = "https://www.eumetsat.int/"
 
@@ -87,7 +91,7 @@ summary = "Quality assessment and assurance of Copernicus Climate Services datas
 where = "Europe"
 employer = "Oxidian (freelance)"
 period = "2025 – present"
-topics = ["Data Science", "Training & Capacity Building"]
+topics = ["Data Science", "Training & Capacity Building", "AI / Machine Learning"]
 icon = "shield-checkmark-outline"
 url = "https://climate.copernicus.eu/"
 
@@ -178,7 +182,7 @@ summary = "Modelled the climate impact of floods and droughts across Germany, an
 where = "Germany"
 employer = "GFZ Potsdam"
 period = "2019 – 2021"
-topics = ["Research", "Modelling / Forecasting", "Climate Risk Assessment", "Satellite Earth Observation (EO)", "Data Science"]
+topics = ["Research", "Modelling / Forecasting", "Climate Risk Assessment", "Satellite Earth Observation (EO)", "Data Science", "AI / Machine Learning"]
 icon = "earth-outline"
 url = "https://www.digitalearth-hgf.de/"
 
@@ -197,6 +201,17 @@ topics = ["Research", "Climate Risk Assessment", "Data Science"]
 icon = "thunderstorm-outline"
 url = "https://www.uni-potsdam.de/en/natriskchange"
 
+[[project]]
+title = "Advanced GIS module for environmental science students"
+client = "University of Potsdam"
+sector = "Education"
+summary = "Developed and taught the Advanced GIS module for environmental BSc and MSc students."
+where = "Potsdam, Germany"
+employer = "University of Potsdam"
+period = "2017"
+topics = ["Training & Capacity Building"]
+icon = "map-outline"
+
 
 ######## TMSI – NUS, 2011 – 2015 ########
 
@@ -208,7 +223,7 @@ summary = "Flood risk modelling under climate change scenarios."
 where = "Jakarta and Tangerang, Indonesia"
 employer = "TMSI – NUS"
 period = "2011 – 2015"
-topics = ["Modelling / Forecasting", "Climate Risk Assessment"]
+topics = ["Modelling / Forecasting", "Climate Risk Assessment", "AI / Machine Learning"]
 icon = "business-outline"
 
 [[project]]
@@ -256,6 +271,17 @@ topics = ["Research", "Modelling / Forecasting", "Climate Risk Assessment"]
 icon = "./config/assets/icons/flood.svg"
 url = "https://doi.org/10.1007/978-981-10-7218-5_39"
 link = "Read the Kuching paper"
+
+[[project]]
+title = "Guest Flood Modelling Supervisor for HydroAsia"
+client = "HydroAsia Intensive Research Program"
+sector = "Education"
+summary = "Supervised and guided master's students from around Asia and Europe on flood and hydrological modelling, with the yearly flood problems of Incheon as a real use case."
+where = "Incheon, South Korea"
+employer = "TMSI – NUS"
+period = "2013"
+topics = ["Training & Capacity Building", "Modelling / Forecasting"]
+icon = "school-outline"
 
 
 ######## UNEP-DHI, 2011 ########

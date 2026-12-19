@@ -6,7 +6,7 @@
 # with an error if one is misspelt. "highlight" is the author name shown in bold.
 
 highlight = "Wendi, D."
-profile = "https://www.researchgate.net/profile/dadiyorto-wendi"
+profile = "https://www.researchgate.net/profile/Dadiyorto-Wendi"
 
 ################ Topics #########################
 #################################################
@@ -30,8 +30,8 @@ name = "Satellite EO"
 icon = "./config/assets/icons/satellite.svg"
 
 [[topic]]
-name = "Rainfall"
-icon = "rainy-outline"
+name = "Atmospheric / Weather Pattern"
+icon = "cloudy-outline"
 
 [[topic]]
 name = "Forecasting"
@@ -129,7 +129,7 @@ summary = "Shows how geoscientists and computer scientists can build reusable, c
 title = "El Niño Southern Oscillation (ENSO)-induced hydrological anomalies in central Chile"
 year = "2022"
 type = "Preprint"
-topics = ["Water Resources", "Rainfall"]
+topics = ["Water Resources", "Atmospheric / Weather Pattern"]
 authors = "van Dongen, R., Scherler, D., Wendi, D., Deal, E., Mao, L., Marwan, N., & Meier, C. I."
 source = "EGUsphere [preprint]"
 url = "https://doi.org/10.5194/egusphere-2022-1234"
@@ -149,7 +149,7 @@ summary = "Open-source Python package for computing flood indices and comparing 
 title = "A process-based framework to characterize and classify runoff events: The event typology of Germany"
 year = "2020"
 type = "Journal article"
-topics = ["Flood Modelling", "Rainfall", "Data Mining"]
+topics = ["Flood Modelling", "Atmospheric / Weather Pattern", "Data Mining"]
 authors = "Tarasova, L., Basso, S., Wendi, D., Viglione, A., Kumar, R., & Merz, R."
 source = "Water Resources Research, 56(5), e2019WR026951"
 url = "https://doi.org/10.1029/2019WR026951"
@@ -179,7 +179,7 @@ summary = "Asks whether flash floods are becoming more frequent, severe and dama
 title = "El Niño-Southern Oscillation (ENSO) controls on mean streamflow and streamflow variability in Central Chile"
 year = "2020"
 type = "Conference abstract"
-topics = ["Water Resources", "Rainfall"]
+topics = ["Water Resources", "Atmospheric / Weather Pattern"]
 authors = "van Dongen, R., Scherler, D., Wendi, D., Deal, E., Meier, C., Marwan, N., & Mao, L."
 source = "EGU General Assembly 2020, EGU2020-14011"
 url = "https://doi.org/10.5194/egusphere-egu2020-14011"
@@ -199,7 +199,7 @@ summary = "Compares floods by how they unfold over time, not only by their peak.
 title = "Deriving intensity–duration–frequency (IDF) curves using downscaled in situ rainfall assimilated with remote sensing data"
 year = "2019"
 type = "Journal article"
-topics = ["Rainfall", "Satellite EO"]
+topics = ["Atmospheric / Weather Pattern", "Satellite EO"]
 authors = "Sun, Y., Wendi, D., Kim, D. E., & Liong, S.-Y."
 source = "Geoscience Letters, 6, 17"
 url = "https://doi.org/10.1186/s40562-019-0147-x"
@@ -219,7 +219,7 @@ summary = "Develops recurrence analysis into a tool for flood research: treating
 title = "A case-study based analysis of the specific characteristics of a compound rain-storm / flash-flood / debris flow event: Influences of hydro-geo-environmental conditions and anthropogenic impacts"
 year = "2019"
 type = "Conference abstract"
-topics = ["Flood Modelling", "Climate Risks", "Geomorphology", "Rainfall"]
+topics = ["Flood Modelling", "Climate Risks", "Geomorphology", "Atmospheric / Weather Pattern"]
 authors = "Bronstert, A., Heistermann, M., Laudan, J., Öztürk, U., & Wendi, D."
 source = "EGU General Assembly 2019, EGU2019-7419"
 url = "https://meetingorganizer.copernicus.org/EGU2019/EGU2019-7419.pdf"
@@ -239,7 +239,7 @@ summary = "Measurement noise breaks up the patterns that recurrence analysis rel
 title = "Forensic hydro-meteorological analysis of an extreme flash flood: The 2016-05-29 event in Braunsbach, SW Germany"
 year = "2018"
 type = "Journal article"
-topics = ["Flood Modelling", "Rainfall", "Geomorphology"]
+topics = ["Flood Modelling", "Atmospheric / Weather Pattern", "Geomorphology"]
 authors = "Bronstert, A., Agarwal, A., Boessenkool, B., Crisologo, I., Fischer, M., Heistermann, M., Köhn-Reich, L., López-Tarazón, J. A., Moran, T., Ozturk, U., Reinhardt-Imjela, C., & Wendi, D."
 source = "Science of the Total Environment, 630, 977–991"
 url = "https://doi.org/10.1016/j.scitotenv.2018.02.241"
@@ -249,7 +249,7 @@ summary = "Reconstructs the Braunsbach flash flood from scattered evidence, like
 title = "Rare flash floods and debris flows in southern Germany"
 year = "2018"
 type = "Journal article"
-topics = ["Geomorphology", "Flood Modelling", "Rainfall"]
+topics = ["Geomorphology", "Flood Modelling", "Atmospheric / Weather Pattern"]
 authors = "Ozturk, U., Wendi, D., Crisologo, I., Riemer, A., Agarwal, A., Vogel, K., López-Tarazón, J. A., & Korup, O."
 source = "Science of the Total Environment, 626, 941–952"
 url = "https://doi.org/10.1016/j.scitotenv.2018.01.172"
@@ -309,7 +309,7 @@ summary = "Looks at hydrological signatures, the characteristic features of rive
 title = "The Braunsbach flashflood of May 29, 2016: A forensic analysis of the meteorological origin and the hydrological development an extreme hydro-meteorological event"
 year = "2017"
 type = "Conference abstract"
-topics = ["Flood Modelling", "Rainfall"]
+topics = ["Flood Modelling", "Atmospheric / Weather Pattern"]
 authors = "Bronstert, A., Agarwal, A., Boessenkool, B., Fischer, M., Heistermann, M., Köhn-Reich, L., Moran, T., & Wendi, D."
 source = "EGU General Assembly 2017, EGU2017-2942"
 url = "https://meetingorganizer.copernicus.org/EGU2017/EGU2017-2942.pdf"
@@ -349,7 +349,7 @@ summary = "Forecasts groundwater levels from just rainfall and nearby reservoir 
 title = "Die Sturzflut in Braunsbach, Mai 2016: Eine Bestandsaufnahme und Ereignisbeschreibung"
 year = "2016"
 type = "Report"
-topics = ["Flood Modelling", "Geomorphology", "Rainfall"]
+topics = ["Flood Modelling", "Geomorphology", "Atmospheric / Weather Pattern"]
 authors = "Agarwal, A., Boessenkool, B., Fischer, M., Hahn, I., Köhn, L., Laudan, J., Moran, T., Öztürk, U., Riemer, A., Rözer, V., Sieg, T., Vogel, K., Wendi, D., Bronstert, A., & Thieken, A. H."
 source = "NatRiskChange research training group, University of Potsdam [in German]"
 url = "http://gfzpublic.gfz-potsdam.de/pubman/item/escidoc:1659896"

@@ -3,12 +3,12 @@
 [[doing]]
 title = "Earth Observation Tools"
 icon = "./config/assets/icons/satellite.svg"
-text = "Developing the Hydrological Analysis Toolkits (HAT) and QGIS plugins for ECMWF to analyse and visualise hydrological model outputs from the Copernicus DestinE platform."
+text = "Developing the Python Hydrological Analysis Toolkits (HAT) and QGIS plugins for ECMWF to analyse and visualise hydrological model outputs from the Copernicus DestinE platform."
 
 [[doing]]
 title = "Cloud EO Data Workflows"
 icon = "cloud-outline"
-text = "Building cloud-optimised EO workflows for EUMETSAT, with use cases on European drought, wildfire and marine algal bloom."
+text = "Building and assessing cloud-optimised EO workflows and their infrastructures for EUMETSAT, with big data and cloud computation use cases on European drought, wildfire and marine algal bloom analysis."
 
 [[doing]]
 title = "Severe Weather Warning"
@@ -18,4 +18,4 @@ text = "Piloting an EO-based warning system for JNCC that detects frozen ground 
 [[doing]]
 title = "Climate Data Quality Control"
 icon = "shield-checkmark-outline"
-text = "Assessing and assuring the quality of Copernicus Climate Services datasets, applications and training Jupyter notebooks for ECMWF."
+text = "Assessing and assuring the quality of Copernicus Climate Services datasets, applications and Jupyter notebooks training materials for ECMWF."

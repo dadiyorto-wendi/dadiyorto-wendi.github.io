@@ -805,11 +805,13 @@ main {
   margin-bottom: 30px;
 }
 
+.about-text a,
 .page-intro a {
   display: inline;
   color: var(--orange-yellow-crayola);
 }
 
+.about-text a:hover,
 .page-intro a:hover { text-decoration: underline; }
 
 /* project cards: icon, then title, client, what was done, where and when */

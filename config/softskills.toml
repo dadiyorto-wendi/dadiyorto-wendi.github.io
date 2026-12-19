@@ -44,6 +44,10 @@ title = "Time Series Analysis"
 icon = "pulse-outline"
 
 [[skills]]
+title = "Numerical Modelling / Forecasting"
+icon = "trending-up-outline"
+
+[[skills]]
 title = "Hydrology"
 icon = "rainy-outline"
 

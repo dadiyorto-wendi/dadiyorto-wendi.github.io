@@ -8,6 +8,8 @@ avatar = "./config/assets/avatars/Dadiyorto_Wendi_profile.png"
 username = "dadiyorto-wendi" # <-- github user name
 googlemaps = "https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d160071.78567056425!2d13.36025549536491!3d52.480591611917795!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sde!2sde!4v1719328213796!5m2!1sde!2sde"
 presentation = """
-I am a climate/ environmental scientist, trained with a PhD in Hydrology and career backgrounds in the topics of climate and water/ flood risk modelling, geospatial data science, solar PV energy, sustainability, and climate resilience entrepreneurship.
-I currently work as a freelance Geoscience Lead, developing Earth Observation (EO) tools for ECMWF, EUMETSAT and JNCC. Previously, I co-founded the agrivoltaics analytics company Sunjul, led the global partnership and engagement of the WWF Risk Filter Suite, and led the full chain climate risk modelling and assessments for the banking and mining industry clients.
+I am a climate/ environmental scientist, trained with a PhD in Hydrology and over 15 years of career backgrounds in the topics of climate risk and impact assessment, flood & water resources modelling, geospatial data science, Earth observation / satellite data application, and also Agrivoltaics Energy (Agri-PV) business and tool development.
+I currently work as a freelance Geoscience Lead, developing Earth Observation (EO) tools, applications, and use case workflows for intergovernmental organisations like ECMWF and EUMETSAT, and also for JNCC.
+Previously, I led the global partnership and engagement of the WWF Risk Filter Suite to deliver water and biodiversity risk assessments for various WWF corporate clients, and whilst working for Climate Risk Services, I led the full chain climate risk modelling and assessments for the banking and mining industry clients to support their ESG reporting.
+As an entrepreneurial endeavour, I also co-founded the agrivoltaics SaaS company Sunjul through the funding of <a href='https://ie.cam.ac.uk/support_article/carbon13-is-a-response-to-the-climate-emergency/' target='_blank' rel='noopener'>Carbon13</a>, Cambridge, UK.
 """

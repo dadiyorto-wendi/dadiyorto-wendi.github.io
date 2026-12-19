@@ -1,9 +1,17 @@
-# https://ionic.io/ionicons
-# <ion-icon name="[[name]]"></ion-icon>
-# name = "https://example.com/"
+# Social links in the sidebar, in the order shown.
+# icon = an ionicon name (https://ionic.io/ionicons) or a path to an .svg file
 
-logo-linkedin = "https://www.linkedin.com/in/dadiyorto"
-logo-github = "https://github.com/dadiyorto-wendi"
-logo-twitter = "https://twitter.com/dadiyorto"
-logo-instagram = "https://www.instagram.com/dadiyorto.wendi"
-logo-facebook = "https://www.facebook.com/dadiyorto.wendi"
+[[link]]
+name = "LinkedIn"
+icon = "logo-linkedin"
+url = "https://www.linkedin.com/in/dadiyorto"
+
+[[link]]
+name = "GitHub"
+icon = "logo-github"
+url = "https://github.com/dadiyorto-wendi"
+
+[[link]]
+name = "ResearchGate"
+icon = "./config/assets/icons/researchgate.svg" # Simple Icons, CC0
+url = "https://www.researchgate.net/profile/Dadiyorto-Wendi"
