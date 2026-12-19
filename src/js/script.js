@@ -99,20 +99,28 @@ document.querySelectorAll("[data-topic-filter]").forEach(function (page) {
 const navigationLinks = document.querySelectorAll("[data-nav-link]");
 const pages = document.querySelectorAll("[data-page]");
 
-// add event to all nav link
-for (let i = 0; i < navigationLinks.length; i++) {
-  navigationLinks[i].addEventListener("click", function () {
+// show one page (about, resume, portfolio, publications or contact) and highlight its tab
+const showPage = function (name) {
+  if (![...pages].some(function (page) { return page.dataset.page === name; })) return;
 
-    for (let i = 0; i < pages.length; i++) {
-      if (this.innerHTML.toLowerCase() === pages[i].dataset.page) {
-        pages[i].classList.add("active");
-        navigationLinks[i].classList.add("active");
-        window.scrollTo(0, 0);
-      } else {
-        pages[i].classList.remove("active");
-        navigationLinks[i].classList.remove("active");
-      }
-    }
-
-  });
+  for (let i = 0; i < pages.length; i++) {
+    const match = pages[i].dataset.page === name;
+    pages[i].classList.toggle("active", match);
+    navigationLinks[i].classList.toggle("active", match);
+  }
+  window.scrollTo(0, 0);
 }
+
+// clicking a tab also puts its name in the address bar, so the address can be shared
+navigationLinks.forEach(function (link) {
+  link.addEventListener("click", function () {
+    const name = this.innerHTML.toLowerCase();
+    showPage(name);
+    history.replaceState(null, "", name === "about" ? location.pathname : "#" + name);
+  });
+});
+
+// a link such as https://dadiyorto-wendi.github.io/#publications opens that page directly
+const showPageFromAddress = function () { showPage(location.hash.slice(1).toLowerCase() || "about"); }
+showPageFromAddress();
+window.addEventListener("hashchange", showPageFromAddress);
