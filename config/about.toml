@@ -9,7 +9,7 @@ username = "dadiyorto-wendi" # <-- github user name
 # other profiles of yours that search engines should connect to this site (the sidebar links are added automatically)
 profiles = ["https://orcid.org/0000-0002-9789-579X"]
 # code from Google Search Console (HTML tag method): paste only the content="..." value
-google_site_verification = ""
+google_site_verification = "mMwCNNRr9Q8tdpG9OKawoBfwrlxzwBXurUJhPvChB-Q"
 googlemaps = "https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d160071.78567056425!2d13.36025549536491!3d52.480591611917795!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sde!2sde!4v1719328213796!5m2!1sde!2sde"
 presentation = """
 I am a climate/ environmental scientist, trained with a PhD in Hydrology and over 15 years of career backgrounds in the topics of climate risk and impact assessment, flood & water resources modelling, geospatial data science, Earth observation / satellite data application, and also Agrivoltaics Energy (Agri-PV) business and tool development.
