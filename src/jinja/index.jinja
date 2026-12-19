@@ -1,4 +1,5 @@
-{% set site = 'https://' ~ about.username ~ '.github.io' -%}
+{% set site = 'https://' ~ about.username ~ '.github.io/' -%}
+{% set avatar_url = site ~ about.avatar | replace('./', '') -%}
 {% set summary = about.presentation.strip().split('\n')[0] -%}
 {% set headline = about.name ~ ' | ' ~ about.roles | join(', ') -%}
 <!DOCTYPE html>
@@ -6,28 +7,45 @@
 
 <head>
   <!--meta-->
-  <title>{{about.name}} | Portfolio</title>
+  <title>{{headline}}</title>
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="{{summary}}">
   <meta property="og:locale" content="en_US">
-  <meta property="og:type" content="product">
+  <meta property="og:type" content="profile">
   <meta property="og:url" content="{{site}}">
   <meta property="og:title" content="{{headline}}">
   <meta property="og:description" content="{{summary}}">
-  <meta property="og:image" content="{{site}}/{{about.avatar | replace('./', '')}}">
-  <meta property="og:image:secure_url" content="{{site}}/{{about.avatar | replace('./', '')}}">
+  <meta property="og:image" content="{{avatar_url}}">
+  <meta property="og:image:secure_url" content="{{avatar_url}}">
   <meta property="og:site_name" content="{{headline}}">
-  <meta name="twitter:card" content="photo">
-  <meta name="twitter:creator" content="@{{about.username}}">
+  <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="{{headline}}">
   <meta name="twitter:description" content="{{summary}}">
-  <meta name="twitter:image" content="{{site}}/{{about.avatar | replace('./', '')}}">
+  <meta name="twitter:image" content="{{avatar_url}}">
   <meta name="twitter:image:width" content="200">
   <meta name="twitter:image:height" content="200">
   <meta name="keywords" content="{{about.name}}, {{about.roles | join(', ')}}, {{projects.topic | map(attribute='name') | join(', ')}}" />
   <link href="{{site}}" rel="canonical">
+  {% if about.google_site_verification %}
+  <meta name="google-site-verification" content="{{about.google_site_verification}}">
+  {% endif %}
+  <!-- tells search engines who this page is about, and links the profiles that belong to the same person -->
+  {% set person = {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": about.name,
+    "honorificPrefix": about.honorific,
+    "url": site,
+    "image": avatar_url,
+    "jobTitle": resume.experience[0].title,
+    "description": summary,
+    "address": {"@type": "PostalAddress", "addressLocality": about.location.split(',')[0], "addressCountry": about.location.split(', ')[-1]},
+    "knowsAbout": softskills.skills | map(attribute='title') | list,
+    "sameAs": social.link | map(attribute='url') | list + about.profiles,
+  } -%}
+  <script type="application/ld+json">{{ person | tojson }}</script>
   <!--meta-->
 
 

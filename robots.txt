@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dadiyorto-wendi.github.io/sitemap.xml
