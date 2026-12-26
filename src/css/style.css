@@ -612,7 +612,7 @@ main {
  * #key strengths 
  */
 
-.strengths { margin-bottom: 35px; }
+.strengths { margin-bottom: 0; }
 
 .strengths-title { margin-bottom: 20px; }
 
@@ -1764,7 +1764,13 @@ textarea.form-input::-webkit-resizer { display: none; }
 
   .sidebar, article { width: auto; }
 
-  article { min-height: 100%; }
+  /* the open page reaches at least the bottom of the sidebar, with the footer below it */
+  .main-content {
+    display: flex;
+    flex-direction: column;
+  }
+
+  article { flex-grow: 1; }
 
 
 
