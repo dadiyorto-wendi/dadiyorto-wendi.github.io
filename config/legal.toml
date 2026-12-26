@@ -1,0 +1,14 @@
+# Impressum (legal notice, § 5 DDG) and privacy policy (Datenschutzerklärung).
+# The privacy policy is always built. The Impressum is built, and linked at the bottom of every page,
+# only once the address below is filled in.
+# Your name and email come from about.toml.
+
+# A postal address where you can receive letters (a P.O. box is not allowed), one line per item, e.g.
+# address = ["Musterstraße 1", "10115 Berlin"]
+address = []
+country = "Germany"
+
+phone = ""    # optional
+vat_id = ""   # optional: your VAT ID (USt-IdNr.), if you have one
+
+updated = "December 2026"   # shown at the end of the privacy policy

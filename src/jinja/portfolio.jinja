@@ -1,5 +1,5 @@
 <!-- portfolio.jinja -->
-{% from 'macros.jinja' import icon, topic_filter %}
+{% from 'macros.jinja' import icon, topic_filter, project_details %}
 <article class="portfolio" data-page="portfolio">
 
   <header>
@@ -24,23 +24,7 @@
 
           <h3 class="project-title">{{project.title}}</h3>
 
-          <p class="project-client">
-            {{project.client}}
-            <span class="project-sector">{{project.sector}}</span>
-          </p>
-
-          <p class="project-summary">{{project.summary}}</p>
-
-          <ul class="project-meta">
-            <li>{{ icon('location-outline') }}<span>{{project.where}}</span></li>
-            <li>{{ icon('briefcase-outline') }}<span>{{project.employer}} · {{project.period}}</span></li>
-          </ul>
-
-          {% if project.url %}
-          <a class="project-link" href="{{project.url}}" target="_blank" rel="noopener">
-            {{project.link or 'View project'}} {{ icon('open-outline') }}
-          </a>
-          {% endif %}
+          {{ project_details(project) }}
 
         </div>
 

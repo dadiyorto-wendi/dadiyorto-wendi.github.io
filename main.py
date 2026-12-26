@@ -1,3 +1,5 @@
+import os
+import re
 from datetime import datetime
 
 import toml  # type: ignore
@@ -13,6 +15,7 @@ class Portfolio:
         self.resume_toml = "config/resume.toml"
         self.projects_toml = "config/projects.toml"
         self.publications_toml = "config/publications.toml"
+        self.legal_toml = "config/legal.toml"
 
     def read_file(self, file_path):
         with open(file_path, "r", encoding="utf-8") as file:
@@ -46,7 +49,14 @@ class Portfolio:
         return self.load_toml_file(self.social_toml)
 
     def doing(self):
-        return self.load_toml_file(self.doing_toml)["doing"]
+        """Highlights on the About page: each opens the details of a Portfolio project, so the two always match."""
+        projects = {project["title"]: project for project in self.projects()["project"]}
+        highlights = self.load_toml_file(self.doing_toml)["doing"]
+        for highlight in highlights:
+            if highlight["project"] not in projects:
+                raise ValueError(f"Highlight '{highlight['title']}' names an unknown project: '{highlight['project']}'")
+            highlight["details"] = projects[highlight["project"]]
+        return highlights
 
     def softskills(self):
         return self.load_toml_file(self.softskills_toml)
@@ -72,8 +82,25 @@ class Portfolio:
     def projects(self):
         return self.with_topic_counts(self.load_toml_file(self.projects_toml), "project")
 
+    def legal(self):
+        return self.load_toml_file(self.legal_toml)
+
     def publications(self):
         return self.with_topic_counts(self.load_toml_file(self.publications_toml), "publication")
+
+
+# ionicons are served from this website, so every icon a page names must be in this folder
+ICON_FOLDER = "src/vendor/ionicons/svg"
+
+
+def check_icons(pages):
+    names = set()
+    for html in pages:
+        names.update(re.findall(r'<ion-icon[^>]*\bname="([^"]+)"', html))
+    missing = sorted(name for name in names if not os.path.exists(f"{ICON_FOLDER}/{name}.svg"))
+    if missing:
+        raise ValueError(f"Icons missing from {ICON_FOLDER}: {missing}. "
+                         "Copy them from the svg folder of the ionicons 5.5.2 package (dist/ionicons/svg).")
 
 
 if __name__ == "__main__":
@@ -85,20 +112,32 @@ if __name__ == "__main__":
     resume = portfolio.resume()
     projects = portfolio.projects()
     publications = portfolio.publications()
+    legal = portfolio.legal()
+    # the Impressum needs a postal address, so it is built and linked only once one is filled in
+    legal["impressum"] = bool(legal["address"])
 
     env = Environment(loader=FileSystemLoader("src/jinja"))
     env.filters["format_date"] = portfolio.format_date
 
-    template = env.get_template("index.jinja")
+    pages = {
+        "index.html": env.get_template("index.jinja").render(
+            about=about,
+            social=social,
+            doing=doing,
+            softskills=softskills,
+            resume=resume,
+            projects=projects,
+            publications=publications,
+            legal=legal,
+        )
+    }
 
-    html_render = template.render(
-        about=about,
-        social=social,
-        doing=doing,
-        softskills=softskills,
-        resume=resume,
-        projects=projects,
-        publications=publications,
-    )
+    for page in ["privacy", "impressum"] if legal["impressum"] else ["privacy"]:
+        pages[f"{page}.html"] = env.get_template("legal.jinja").render(page=page, about=about, legal=legal)
+    if not legal["impressum"]:
+        print("Impressum not built: add your postal address in config/legal.toml to add it")
 
-    portfolio.write_file("index.html", html_render)
+    check_icons(pages.values())
+
+    for path, html in pages.items():
+        portfolio.write_file(path, html)

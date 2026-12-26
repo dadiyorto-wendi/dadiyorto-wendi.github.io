@@ -1,5 +1,5 @@
 <!-- about.jinja -->
-{% from 'macros.jinja' import icon %}
+{% from 'macros.jinja' import icon, project_details %}
 <article class="about  active" data-page="about">
 
   <header>
@@ -29,19 +29,19 @@
       {% for do in doing %}
 
       <li class="service-item">
+        <details>
 
-        <div class="service-icon-box">
-          {{ icon(do.icon) }}
-        </div>
+          <summary class="service-summary">
+            <span class="service-icon-box">{{ icon(do.icon) }}</span>
+            <h4 class="h4 service-item-title">{{do.title}}</h4>
+            <ion-icon name="chevron-down-outline" class="chevron" aria-hidden="true"></ion-icon>
+          </summary>
 
-        <div class="service-content-box">
-          <h4 class="h4 service-item-title">{{do.title}}</h4>
+          <div class="service-details">
+            {{ project_details(do.details) }}
+          </div>
 
-          <p class="service-item-text">
-            {{do.text}}
-          </p>
-        </div>
-
+        </details>
       </li>
 
       {% endfor %}

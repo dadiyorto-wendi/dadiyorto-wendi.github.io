@@ -1,0 +1,50 @@
+<!-- legal.jinja: page layout for the Impressum and the privacy policy (page = "impressum" or "privacy") -->
+{% from 'macros.jinja' import icon, site_footer %}
+{% set titles = {"impressum": "Impressum (legal notice)", "privacy": "Privacy policy (Datenschutzerklärung)"} -%}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{titles[page]}} | {{about.name}}</title>
+  <meta name="robots" content="noindex">
+  <link rel="shortcut icon" href="./src/images/logo.ico" type="image/x-icon">
+  <link rel="stylesheet" href="./src/css/style.css">
+</head>
+
+<body>
+
+  <main class="legal">
+
+    <article class="active">
+
+      <a class="legal-back" href="./">{{ icon('arrow-back-outline') }} Back to the website</a>
+
+      <header>
+        <h2 class="h2 article-title">{{titles[page]}}</h2>
+      </header>
+
+      <div class="legal-text">
+        {% include page ~ '.jinja' %}
+      </div>
+
+    </article>
+
+    {{ site_footer(legal) }}
+
+  </main>
+
+  <!-- the email address is written as name[at]domain in the page to deter spam bots -->
+  <script>
+    document.querySelectorAll("a[data-email]").forEach(function (link) {
+      link.href = "mailto:" + link.dataset.email.replace("[at]", "@");
+    });
+  </script>
+
+  <script type="module" src="./src/vendor/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="./src/vendor/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>

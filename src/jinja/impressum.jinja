@@ -1,0 +1,21 @@
+<!-- impressum.jinja: legal notice required for websites run from Germany (§ 5 DDG) -->
+<h3>Information according to § 5 DDG</h3>
+<p>
+  {{about.honorific}} {{about.name}}<br>
+  {% for line in legal.address %}{{line}}<br>{% endfor %}
+  {{legal.country}}
+</p>
+
+<h3>Contact</h3>
+<p>
+  Email: <a data-email="{{about.email}}">{{about.email}}</a>
+  {% if legal.phone %}<br>Phone: {{legal.phone}}{% endif %}
+</p>
+
+{% if legal.vat_id %}
+<h3>VAT ID</h3>
+<p>VAT identification number according to § 27a of the German VAT Act (UStG): {{legal.vat_id}}</p>
+{% endif %}
+
+<h3>Responsible for the content according to § 18 (2) MStV</h3>
+<p>{{about.honorific}} {{about.name}}, address as above</p>

@@ -1,0 +1,70 @@
+<!-- privacy.jinja: privacy policy under the EU General Data Protection Regulation (GDPR) -->
+<h3>Who is responsible</h3>
+<p>
+  The controller for this website under the EU General Data Protection Regulation (GDPR) is
+  {{about.honorific}} {{about.name}}, {{legal.address | join(', ') if legal.impressum else about.location.split(',')[0]}}, {{legal.country}},
+  email <a data-email="{{about.email}}">{{about.email}}</a>.
+  {% if legal.impressum %}See also the <a href="./impressum.html">Impressum</a>.{% endif %}
+</p>
+
+<h3>In short</h3>
+<p>
+  This website sets no cookies and does not follow you across other websites. It only counts visits anonymously.
+  The fonts and icons are served from this website itself, so opening it sends no data to Google or to font and icon providers.
+</p>
+
+<h3>Hosting on GitHub Pages</h3>
+<p>
+  This website is hosted on GitHub Pages, a service of GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA.
+  When you open the website, your browser sends GitHub technical data such as your IP address, the date and time, the page requested and your browser type.
+  GitHub logs visitor IP addresses to keep the service secure, and this data may be processed in the USA.
+  The legal basis is my legitimate interest in presenting this website securely and reliably (Art. 6(1)(f) GDPR).
+  For details, see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub General Privacy Statement</a>.
+</p>
+
+<h3>Visitor statistics (GoatCounter)</h3>
+<p>
+  I use GoatCounter (goatcounter.com) to count visits. For each page view it records the page, the website you came from,
+  your browser and operating system, and your country, which is derived from your IP address.
+  GoatCounter does not store your IP address and sets no cookies: to recognise a visit, it keeps a hash of your IP address,
+  browser details and a random value in memory for 8 hours, and never writes it to disk.
+  Only totals are stored, so I cannot identify individual visitors.
+  The legal basis is my legitimate interest in knowing how often this website is visited and from which countries (Art. 6(1)(f) GDPR).
+  You can prevent the count by blocking the script from gc.zgo.at, for example with a content blocker.
+  See the <a href="https://www.goatcounter.com/privacy" target="_blank" rel="noopener">GoatCounter privacy policy</a>.
+</p>
+
+<h3 id="google-maps">Map on the Contact page (Google Maps)</h3>
+<p>
+  The Contact page can show a map from Google Maps, provided by Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland.
+  The map only loads after you click "Show map". Google then receives your IP address and other technical data,
+  may set cookies, and may transfer data to the USA.
+  The legal basis is your consent, given by clicking (Art. 6(1)(a) GDPR and § 25(1) TDDDG). Your choice is not remembered: after you reload the page, the map stays hidden until you click again.
+  See the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.
+</p>
+
+<h3>Contact by email</h3>
+<p>
+  The contact form does not send your message to any server: it opens your own email program with the message filled in.
+  If you email me, I use your email address and message only to reply. The legal basis is Art. 6(1)(b) GDPR where your message
+  concerns a possible contract, and otherwise my legitimate interest in answering (Art. 6(1)(f) GDPR).
+  I delete the correspondence once it is no longer needed, unless I am required by law to keep it.
+</p>
+
+<h3>Links to other websites</h3>
+<p>
+  The links to LinkedIn, GitHub, ResearchGate, publishers and other websites are plain links.
+  No data goes to those websites unless you click a link; their own privacy policies then apply.
+</p>
+
+<h3>Your rights</h3>
+<p>
+  You have the right to access your data (Art. 15 GDPR), to have it corrected (Art. 16) or erased (Art. 17),
+  to restrict its processing (Art. 18), to data portability (Art. 20), and to object to processing based on legitimate interest (Art. 21).
+  You can withdraw your consent at any time, with effect for the future (Art. 7(3)).
+  To use these rights, email me at the address above.
+  You also have the right to lodge a complaint with a data protection supervisory authority (Art. 77), for example the
+  Berlin Commissioner for Data Protection and Freedom of Information (Berliner Beauftragte für Datenschutz und Informationsfreiheit).
+</p>
+
+<p class="legal-updated">Last updated: {{legal.updated}}</p>

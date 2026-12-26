@@ -77,3 +77,35 @@
     All {{total}} {{noun}}s
   </p>
 {% endmacro %}
+
+{# A project's details, shown on its Portfolio card and in the About page highlight that opens it #}
+{% macro project_details(project) %}
+  <p class="project-client">
+    {{project.client}}
+    <span class="project-sector">{{project.sector}}</span>
+  </p>
+
+  <p class="project-summary">{{project.summary}}</p>
+
+  <ul class="project-meta">
+    <li>{{ icon('location-outline') }}<span>{{project.where}}</span></li>
+    <li>{{ icon('briefcase-outline') }}<span>{{project.employer}} · {{project.period}}</span></li>
+  </ul>
+
+  {% if project.url %}
+  <a class="project-link" href="{{project.url}}" target="_blank" rel="noopener">
+    {{project.link or 'View project'}} {{ icon('open-outline') }}
+  </a>
+  {% endif %}
+{% endmacro %}
+
+{# Links to the privacy policy, and to the Impressum once it exists, at the bottom of every page #}
+{% macro site_footer(legal) %}
+  <footer class="site-footer">
+    {% if legal.impressum %}
+    <a href="./impressum.html">Impressum</a>
+    <span aria-hidden="true">·</span>
+    {% endif %}
+    <a href="./privacy.html">Privacy policy</a>
+  </footer>
+{% endmacro %}

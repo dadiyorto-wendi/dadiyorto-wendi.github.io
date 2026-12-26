@@ -95,6 +95,18 @@ document.querySelectorAll("[data-topic-filter]").forEach(function (page) {
 
 
 
+// Contact page: the Google map only loads after the visitor clicks "Show map"
+const mapButton = document.querySelector("[data-map-btn]");
+
+mapButton.addEventListener("click", function () {
+  const map = document.querySelector("[data-map]");
+  map.src = map.dataset.src;
+  map.hidden = false;
+  this.closest(".mapbox-consent").remove();
+});
+
+
+
 // page navigation variables
 const navigationLinks = document.querySelectorAll("[data-nav-link]");
 const pages = document.querySelectorAll("[data-page]");

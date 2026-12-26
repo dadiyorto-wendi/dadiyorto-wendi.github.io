@@ -1,21 +1,24 @@
+# "Highlight on my latest works" on the About page.
+# Each highlight shows its title; clicking it opens the details of the Portfolio project named in project
+# (copy that project's title exactly from projects.toml), so both pages always show the same information.
 # icon = an ionicon name (https://ionic.io/ionicons) or a path to an .svg file
 
 [[doing]]
 title = "Earth Observation Tools"
 icon = "./config/assets/icons/satellite.svg"
-text = "Developing the Python Hydrological Analysis Toolkits (HAT) and QGIS plugins for ECMWF to analyse and visualise hydrological model outputs from the Copernicus DestinE platform."
+project = "Hydrological Analysis Toolkits (HAT) and QGIS plugins"
 
 [[doing]]
-title = "Cloud EO Data Workflows"
+title = "Cloud-Optimised EO Data Workflow"
 icon = "cloud-outline"
-text = "Building and assessing cloud-optimised EO workflows and their infrastructures for EUMETSAT, with big data and cloud computation use cases on European drought, wildfire and marine algal bloom analysis."
+project = "Cloud-Optimised EO Data Workflow"
 
 [[doing]]
 title = "Severe Weather Warning"
 icon = "snow-outline"
-text = "Piloting an EO-based warning system for JNCC that detects frozen ground and snow cover for wildlife conservation in the UK."
+project = "Severe weather scheme / warning system"
 
 [[doing]]
 title = "Climate Data Quality Control"
 icon = "shield-checkmark-outline"
-text = "Assessing and assuring the quality of Copernicus Climate Services datasets, applications and Jupyter notebooks training materials for ECMWF."
+project = "Copernicus Climate Services quality assurance"

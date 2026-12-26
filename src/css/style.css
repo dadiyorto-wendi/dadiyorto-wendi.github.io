@@ -8,6 +8,41 @@
  */
 
 
+/* Poppins, served from this website (SIL Open Font License, see src/fonts) */
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('../fonts/poppins-latin-300-normal.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../fonts/poppins-latin-400-normal.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('../fonts/poppins-latin-500-normal.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('../fonts/poppins-latin-600-normal.woff2') format('woff2');
+}
+
+
 
 
 
@@ -531,13 +566,13 @@ main {
 .service-list {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 20px;
+  align-items: start;
+  gap: 15px;
 }
 
 .service-item {
   position: relative;
   background: var(--border-gradient-onyx);
-  padding: 20px;
   border-radius: 14px;
   box-shadow: var(--shadow-2);
   z-index: 1;
@@ -552,24 +587,38 @@ main {
   z-index: -1;
 }
 
-.service-icon-box { margin-bottom: 10px; }
+/* each highlight shows its title; clicking it opens the project details */
+.service-summary {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 20px;
+  cursor: pointer;
+  list-style: none;
+  border-radius: 14px;
+}
+
+.service-summary::-webkit-details-marker { display: none; }
+
+.service-summary:focus-visible { outline: 2px solid var(--orange-yellow-crayola); }
+
+.service-icon-box {
+  flex-shrink: 0;
+  display: flex;
+}
 
 .service-icon-box ion-icon {
-  margin: auto;
   color: var(--orange-yellow-crayola);
-  font-size: 32px;
+  font-size: 28px;
 }
 
-.service-content-box { text-align: center; }
+.service-item-title { transition: var(--transition-1); }
 
-.service-item-title { margin-bottom: 7px; }
+.service-summary:hover .service-item-title { color: var(--orange-yellow-crayola); }
 
-.service-item-text {
-  color: var(--light-gray);
-  font-size: var(--fs-6);
-  font-weight: var(--fw-3);
-  line-height: 1.6;
-}
+.service-summary .chevron { margin-left: auto; }
+
+.service-details { padding: 0 20px 20px 63px; }
 
 
 /**
@@ -605,6 +654,77 @@ main {
 }
 
 
+
+
+
+
+
+/*-----------------------------------*\
+  #FOOTER AND LEGAL PAGES
+\*-----------------------------------*/
+
+/* links to the Impressum and privacy policy, at the bottom of every page */
+/* it sits on the light page background, outside the dark cards, so it uses dark text */
+.site-footer {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  color: hsl(0, 0%, 35%);
+  font-size: var(--fs-7);
+  padding: 18px 0 5px;
+}
+
+.site-footer a { color: hsl(0, 0%, 30%); }
+
+.site-footer a:hover {
+  color: hsl(0, 0%, 10%);
+  text-decoration: underline;
+}
+
+/* the Impressum and privacy policy pages */
+main.legal {
+  display: block;
+  max-width: 900px;
+  margin: 15px auto 30px;
+  padding: 0 12px;
+}
+
+.legal-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--orange-yellow-crayola);
+  font-size: var(--fs-6);
+  margin-bottom: 15px;
+}
+
+.legal-back:hover { text-decoration: underline; }
+
+.legal-text h3 {
+  color: var(--white-2);
+  font-size: var(--fs-4);
+  font-weight: var(--fw-500);
+  margin: 22px 0 8px;
+}
+
+.legal-text p {
+  color: var(--light-gray);
+  font-size: var(--fs-6);
+  font-weight: var(--fw-300);
+  line-height: 1.7;
+}
+
+.legal-text a {
+  display: inline;
+  color: var(--orange-yellow-crayola);
+}
+
+.legal-text a:hover { text-decoration: underline; }
+
+.legal-updated {
+  margin-top: 25px;
+  color: var(--light-gray-70) !important;
+}
 
 
 
@@ -1154,6 +1274,36 @@ details[open] .chevron { transform: rotate(0.5turn); }
   filter: grayscale(1) invert(1);
 }
 
+/* shown instead of the map until the visitor asks for it */
+.mapbox-consent {
+  height: 100%;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 12px;
+  padding: 20px;
+  text-align: center;
+  background: var(--eerie-black-1);
+  color: var(--light-gray);
+  font-size: var(--fs-7);
+  line-height: 1.6;
+}
+
+.mapbox-btn {
+  background: var(--orange-yellow-crayola);
+  color: var(--smoky-black);
+  font-size: var(--fs-6);
+  font-weight: var(--fw-500);
+  border-radius: 10px;
+  padding: 8px 18px;
+}
+
+.mapbox-btn:hover { opacity: 0.85; }
+
+.mapbox-consent a { color: var(--orange-yellow-crayola); }
+
+.mapbox-consent a:hover { text-decoration: underline; }
+
 .contact-form { margin-bottom: 10px; }
 
 .form-title { margin-bottom: 20px; }
@@ -1386,20 +1536,9 @@ textarea.form-input::-webkit-resizer { display: none; }
 
   /* service */
 
-  .service-item {
-    display: flex;
-    justify-content: flex-start;
-    align-items: flex-start;
-    gap: 18px;
-    padding: 30px;
-  }
+  .service-summary { padding: 22px 25px; }
 
-  .service-icon-box {
-    margin-bottom: 0;
-    margin-top: 5px;
-  }
-
-  .service-content-box { text-align: left; }
+  .service-details { padding: 0 25px 24px 68px; }
 
   /**
    * #RESUME

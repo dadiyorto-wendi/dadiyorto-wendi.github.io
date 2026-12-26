@@ -5,11 +5,15 @@
     <h2 class="h2 article-title">Contact</h2>
   </header>
 
+  <!-- the Google map only loads when the visitor asks for it, so Google gets no data before that -->
   <section class="mapbox" data-mapbox>
     <figure>
-      <iframe
-        src="{{about.googlemaps}}"
-        width="400" height="300" loading="lazy" title="Map of {{about.location}}"></iframe>
+      <iframe data-map data-src="{{about.googlemaps}}" width="400" height="300" title="Map of {{about.location}}" hidden></iframe>
+      <div class="mapbox-consent">
+        <p>The map of {{about.location}} comes from Google Maps. Showing it sends your IP address to Google.</p>
+        <button class="mapbox-btn" data-map-btn>Show map</button>
+        <a href="./privacy.html#google-maps">Privacy policy</a>
+      </div>
     </figure>
   </section>
 
