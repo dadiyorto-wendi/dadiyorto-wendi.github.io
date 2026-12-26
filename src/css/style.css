@@ -563,49 +563,8 @@ main {
 
 .service-title { margin-bottom: 20px; }
 
-/* the highlights are Portfolio cards (see #PORTFOLIO) that show only their title until clicked */
+/* the highlights are Portfolio cards (see #PORTFOLIO) */
 .highlight-intro { margin: -8px 0 20px; }
-
-.highlight-list { align-items: start; }
-
-/* the card frame comes from .project-item; the padding moves to the clickable title row */
-.project-item.highlight-item {
-  display: block;
-  padding: 0;
-}
-
-.highlight-summary {
-  display: flex;
-  align-items: center;
-  gap: 15px;
-  padding: 16px;
-  cursor: pointer;
-  list-style: none;
-  border-radius: 12px;
-}
-
-.highlight-summary::-webkit-details-marker { display: none; }
-
-.highlight-summary:focus-visible { outline: 2px solid var(--orange-yellow-crayola); }
-
-.highlight-summary .project-title {
-  margin-bottom: 0;
-  transition: var(--transition-1);
-}
-
-.highlight-summary:hover .project-title { color: var(--orange-yellow-crayola); }
-
-.highlight-summary .chevron { margin-left: auto; }
-
-/* once open, the details sit under the title just as on the Portfolio card */
-.highlight-item details[open] .highlight-summary {
-  align-items: flex-start;
-  padding-bottom: 4px;
-}
-
-.highlight-item details[open] .chevron { margin-top: 3px; }
-
-.highlight-details { padding: 0 16px 16px 71px; }
 
 
 /**
@@ -921,23 +880,21 @@ main.legal {
 .about-text a:hover,
 .page-intro a:hover { text-decoration: underline; }
 
-/* project cards: icon, then title, client, what was done, where and when */
+/* project cards, also used for the highlights on the About page: icon and title, which open
+   to the client, what was done, where and when */
 
 .project-list {
   display: grid;
   grid-template-columns: 1fr;
   gap: 12px;
   margin-bottom: 10px;
+  align-items: start; /* opening a card does not stretch the one next to it */
 }
 
 .project-item {
-  display: flex;
-  align-items: flex-start;
-  gap: 15px;
   background: var(--eerie-black-1);
   border: 1px solid var(--jet);
   border-radius: 12px;
-  padding: 16px;
   transition: var(--transition-1);
   animation: project-in 0.25s ease forwards;
 }
@@ -960,15 +917,41 @@ main.legal {
 
 .project-icon ion-icon { font-size: 20px; }
 
-.project-body { min-width: 0; }
+.project-head {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 16px;
+  cursor: pointer;
+  list-style: none;
+  border-radius: 12px;
+}
+
+.project-head::-webkit-details-marker { display: none; }
+
+.project-head:focus-visible { outline: 2px solid var(--orange-yellow-crayola); }
 
 .project-title {
   color: var(--white-2);
   font-size: var(--fs-5);
   font-weight: var(--fw-500);
   line-height: 1.35;
-  margin-bottom: 4px;
+  transition: var(--transition-1);
 }
+
+.project-head:hover .project-title { color: var(--orange-yellow-crayola); }
+
+.project-head .chevron { margin-left: auto; }
+
+/* once open, the title row lines up at the top and the details sit under the title */
+.project-item details[open] .project-head {
+  align-items: flex-start;
+  padding-bottom: 4px;
+}
+
+.project-item details[open] .chevron { margin-top: 3px; }
+
+.project-details { padding: 0 16px 16px 71px; }
 
 .project-client {
   color: var(--light-gray);

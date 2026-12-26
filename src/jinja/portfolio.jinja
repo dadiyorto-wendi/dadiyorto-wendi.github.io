@@ -1,5 +1,5 @@
 <!-- portfolio.jinja -->
-{% from 'macros.jinja' import icon, topic_filter, project_details %}
+{% from 'macros.jinja' import topic_filter, project_card %}
 <article class="portfolio" data-page="portfolio">
 
   <header>
@@ -17,17 +17,7 @@
       {% for project in projects.project %}
 
       <li class="project-item" data-topics="{{project.topics | join('|')}}">
-
-        <span class="icon-box project-icon">{{ icon(project.icon) }}</span>
-
-        <div class="project-body">
-
-          <h3 class="project-title">{{project.title}}</h3>
-
-          {{ project_details(project) }}
-
-        </div>
-
+        {{ project_card(project, 'h3') }}
       </li>
 
       {% endfor %}

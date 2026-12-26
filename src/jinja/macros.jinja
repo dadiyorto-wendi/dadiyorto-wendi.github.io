@@ -79,6 +79,24 @@
 {% endmacro %}
 
 {# A project's details, shown on its Portfolio card and in the About page highlight that opens it #}
+{# A project card's content: icon and title, which open the details when clicked.
+   heading is the title's heading level on its page. #}
+{% macro project_card(project, heading) %}
+  <details>
+
+    <summary class="project-head">
+      <span class="icon-box project-icon">{{ icon(project.icon) }}</span>
+      <{{heading}} class="project-title">{{project.title}}</{{heading}}>
+      <ion-icon name="chevron-down-outline" class="chevron" aria-hidden="true"></ion-icon>
+    </summary>
+
+    <div class="project-details">
+      {{ project_details(project) }}
+    </div>
+
+  </details>
+{% endmacro %}
+
 {% macro project_details(project) %}
   <p class="project-client">
     {{project.client}}

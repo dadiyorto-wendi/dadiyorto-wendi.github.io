@@ -1,5 +1,5 @@
 <!-- about.jinja -->
-{% from 'macros.jinja' import icon, project_details %}
+{% from 'macros.jinja' import icon, project_card %}
 <article class="about  active" data-page="about">
 
   <header>
@@ -29,28 +29,13 @@
       The full project list and info can be found on my <a href="#portfolio">Portfolio page</a>.
     </p>
 
-    <!-- the same cards as on the Portfolio page (projects marked highlight = true), showing the title until clicked -->
-    <ul class="project-list highlight-list">
+    <!-- the same cards as on the Portfolio page: the projects marked highlight = true -->
+    <ul class="project-list">
       {% for project in projects.project if project.highlight %}
-
-      <li class="project-item highlight-item">
-        <details>
-
-          <summary class="highlight-summary">
-            <span class="icon-box project-icon">{{ icon(project.icon) }}</span>
-            <h4 class="project-title">{{project.title}}</h4>
-            <ion-icon name="chevron-down-outline" class="chevron" aria-hidden="true"></ion-icon>
-          </summary>
-
-          <div class="highlight-details">
-            {{ project_details(project) }}
-          </div>
-
-        </details>
+      <li class="project-item">
+        {{ project_card(project, 'h4') }}
       </li>
-
       {% endfor %}
-
     </ul>
 
   </section>

@@ -73,7 +73,6 @@ employer = "Oxidian (freelance)"
 period = "2025 – present"
 topics = ["Tool / Use Cases Development", "Satellite Earth Observation (EO)", "Data Science", "AI / Machine Learning"]
 icon = "cloud-outline"
-url = "https://www.eumetsat.int/"
 
 [[project]]
 title = "Severe weather scheme / warning system"
