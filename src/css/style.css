@@ -1770,7 +1770,12 @@ textarea.form-input::-webkit-resizer { display: none; }
     flex-direction: column;
   }
 
-  article { flex-grow: 1; }
+  /* full width of the content column: in this column layout the centring margins from
+     smaller screens would otherwise shrink the card to the width of its content */
+  article {
+    flex-grow: 1;
+    margin-inline: 0;
+  }
 
 
 
