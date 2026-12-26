@@ -10,7 +10,6 @@ class Portfolio:
     def __init__(self):
         self.about_toml = "config/about.toml"
         self.social_toml = "config/social.toml"
-        self.doing_toml = "config/doing.toml"
         self.softskills_toml = "config/softskills.toml"
         self.resume_toml = "config/resume.toml"
         self.projects_toml = "config/projects.toml"
@@ -47,16 +46,6 @@ class Portfolio:
 
     def social(self):
         return self.load_toml_file(self.social_toml)
-
-    def doing(self):
-        """Highlights on the About page: each opens the details of a Portfolio project, so the two always match."""
-        projects = {project["title"]: project for project in self.projects()["project"]}
-        highlights = self.load_toml_file(self.doing_toml)["doing"]
-        for highlight in highlights:
-            if highlight["project"] not in projects:
-                raise ValueError(f"Highlight '{highlight['title']}' names an unknown project: '{highlight['project']}'")
-            highlight["details"] = projects[highlight["project"]]
-        return highlights
 
     def softskills(self):
         return self.load_toml_file(self.softskills_toml)
@@ -106,7 +95,6 @@ def check_icons(pages):
 if __name__ == "__main__":
     portfolio = Portfolio()
     about = portfolio.about()
-    doing = portfolio.doing()
     social = portfolio.social()
     softskills = portfolio.softskills()
     resume = portfolio.resume()
@@ -123,7 +111,6 @@ if __name__ == "__main__":
         "index.html": env.get_template("index.jinja").render(
             about=about,
             social=social,
-            doing=doing,
             softskills=softskills,
             resume=resume,
             projects=projects,

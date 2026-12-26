@@ -25,20 +25,25 @@
 
     <h3 class="h3 service-title">Highlight on my latest works</h3>
 
-    <ul class="service-list">
-      {% for do in doing %}
+    <p class="page-intro highlight-intro">
+      The full project list and info can be found on my <a href="#portfolio">Portfolio page</a>.
+    </p>
 
-      <li class="service-item">
+    <!-- the same cards as on the Portfolio page (projects marked highlight = true), showing the title until clicked -->
+    <ul class="project-list highlight-list">
+      {% for project in projects.project if project.highlight %}
+
+      <li class="project-item highlight-item">
         <details>
 
-          <summary class="service-summary">
-            <span class="service-icon-box">{{ icon(do.icon) }}</span>
-            <h4 class="h4 service-item-title">{{do.title}}</h4>
+          <summary class="highlight-summary">
+            <span class="icon-box project-icon">{{ icon(project.icon) }}</span>
+            <h4 class="project-title">{{project.title}}</h4>
             <ion-icon name="chevron-down-outline" class="chevron" aria-hidden="true"></ion-icon>
           </summary>
 
-          <div class="service-details">
-            {{ project_details(do.details) }}
+          <div class="highlight-details">
+            {{ project_details(project) }}
           </div>
 
         </details>

@@ -8,6 +8,8 @@
 #   where (location of the work), employer and period (the job it was done in), topics, icon
 #   url is optional: when given, the card ends with a link to it, labelled "View project"
 #   or with the text in link.
+#   highlight = true also shows the project under "Highlight on my latest works" on the About page,
+#   as the same card, opened by clicking its title.
 # Projects are listed newest first, grouped by employer.
 
 intro = "Projects for intergovernmental agencies, governments, reinsurers, development banks, mining and corporate clients, WWF offices, research consortia and universities, covering Southeast and East Asia, Europe, Africa, and global supply chains and investment portfolios. Choose a label to see the related projects."
@@ -49,6 +51,7 @@ icon = "easel-outline"
 
 [[project]]
 title = "Hydrological Analysis Toolkits (HAT) and QGIS plugins"
+highlight = true
 client = "ECMWF"
 sector = "Intergovernmental"
 summary = "Developing the Python Hydrological Analysis Toolkits (HAT) and QGIS plugins for ECMWF to analyse and visualise hydrological model outputs from the Copernicus DestinE platform."
@@ -61,6 +64,7 @@ url = "https://github.com/ecmwf/hat"
 
 [[project]]
 title = "Cloud-Optimised EO Data Workflow"
+highlight = true
 client = "EUMETSAT"
 sector = "Intergovernmental"
 summary = "Building and assessing cloud-optimised EO workflows and their infrastructures for EUMETSAT, with big data and cloud computation use cases on European drought, wildfire and marine algal bloom analysis."
@@ -73,6 +77,7 @@ url = "https://www.eumetsat.int/"
 
 [[project]]
 title = "Severe weather scheme / warning system"
+highlight = true
 client = "JNCC"
 sector = "Governmental"
 summary = "Piloting an EO-based warning system for JNCC that detects frozen ground and snow cover for wildlife conservation in the UK."
@@ -85,6 +90,7 @@ url = "https://jncc.gov.uk/our-work/severe-weather-scheme/"
 
 [[project]]
 title = "Copernicus Climate Services quality assurance"
+highlight = true
 client = "ECMWF"
 sector = "Intergovernmental"
 summary = "Assessing and assuring the quality of Copernicus Climate Services datasets, applications and Jupyter notebooks training materials for ECMWF."

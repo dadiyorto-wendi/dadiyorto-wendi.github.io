@@ -65,7 +65,6 @@ config
 |-- about.toml
 |-- blog.toml
 |-- softskills.toml
-|-- doing.toml
 |-- projects.toml
 |-- resume.toml
 |-- social.toml

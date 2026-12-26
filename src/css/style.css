@@ -563,62 +563,49 @@ main {
 
 .service-title { margin-bottom: 20px; }
 
-.service-list {
-  display: grid;
-  grid-template-columns: 1fr;
-  align-items: start;
-  gap: 15px;
+/* the highlights are Portfolio cards (see #PORTFOLIO) that show only their title until clicked */
+.highlight-intro { margin: -8px 0 20px; }
+
+.highlight-list { align-items: start; }
+
+/* the card frame comes from .project-item; the padding moves to the clickable title row */
+.project-item.highlight-item {
+  display: block;
+  padding: 0;
 }
 
-.service-item {
-  position: relative;
-  background: var(--border-gradient-onyx);
-  border-radius: 14px;
-  box-shadow: var(--shadow-2);
-  z-index: 1;
-}
-
-.service-item::before {
-  content: "";
-  position: absolute;
-  inset: 1px;
-  background: var(--bg-gradient-jet);
-  border-radius: inherit;
-  z-index: -1;
-}
-
-/* each highlight shows its title; clicking it opens the project details */
-.service-summary {
+.highlight-summary {
   display: flex;
   align-items: center;
   gap: 15px;
-  padding: 18px 20px;
+  padding: 16px;
   cursor: pointer;
   list-style: none;
-  border-radius: 14px;
+  border-radius: 12px;
 }
 
-.service-summary::-webkit-details-marker { display: none; }
+.highlight-summary::-webkit-details-marker { display: none; }
 
-.service-summary:focus-visible { outline: 2px solid var(--orange-yellow-crayola); }
+.highlight-summary:focus-visible { outline: 2px solid var(--orange-yellow-crayola); }
 
-.service-icon-box {
-  flex-shrink: 0;
-  display: flex;
+.highlight-summary .project-title {
+  margin-bottom: 0;
+  transition: var(--transition-1);
 }
 
-.service-icon-box ion-icon {
-  color: var(--orange-yellow-crayola);
-  font-size: 28px;
+.highlight-summary:hover .project-title { color: var(--orange-yellow-crayola); }
+
+.highlight-summary .chevron { margin-left: auto; }
+
+/* once open, the details sit under the title just as on the Portfolio card */
+.highlight-item details[open] .highlight-summary {
+  align-items: flex-start;
+  padding-bottom: 4px;
 }
 
-.service-item-title { transition: var(--transition-1); }
+.highlight-item details[open] .chevron { margin-top: 3px; }
 
-.service-summary:hover .service-item-title { color: var(--orange-yellow-crayola); }
-
-.service-summary .chevron { margin-left: auto; }
-
-.service-details { padding: 0 20px 20px 63px; }
+.highlight-details { padding: 0 16px 16px 71px; }
 
 
 /**
@@ -1534,11 +1521,6 @@ textarea.form-input::-webkit-resizer { display: none; }
 
   .about-text { margin-bottom: 40px; }
 
-  /* service */
-
-  .service-summary { padding: 22px 25px; }
-
-  .service-details { padding: 0 25px 24px 68px; }
 
   /**
    * #RESUME
@@ -1738,12 +1720,6 @@ textarea.form-input::-webkit-resizer { display: none; }
    * ABOUT
    */
 
-  /* service */
-
-  .service-list {
-    grid-template-columns: 1fr 1fr;
-    gap: 20px 25px;
-  }
 
 
 
